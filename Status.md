@@ -1,0 +1,1 @@
+* 2019-12-12 Made YDKB-C 1.0. Ordered the same boards both on PCBS.io and OSHpark to compare.
