@@ -12,7 +12,7 @@ No boards are tested yet, so no warranty whatsoever.
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-It's published on the site so you don't need to download anything. $0.70 for 4 boards with shipping. Delivery terms are shaky though. My first order (another board) took 19 days, the last one is still in transit after two months.
+It's published on the site so you don't need to download anything. $0.70 for 4 boards with shipping. It might take a while though (9-20 days fabrication, 12-60 days shipping).
 
 * https://pcbs.io/share/zyplm
 
