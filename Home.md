@@ -4,7 +4,7 @@ Welcome to the usb-c wiki!
 
 No boards are tested yet, so no warranty whatsoever.
 
-I used multiple drills to make oblong holes because PCBS.io doesn't support oval plated slots.
+I use multiple drills to make oblong holes because PCBS.io doesn't support oval plated slots.
 
 ## YDKB-C 1.0
 
