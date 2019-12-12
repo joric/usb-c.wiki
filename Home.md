@@ -14,4 +14,8 @@ I've uploaded test gerbers to [PCBS.io](https://pcbs.io/share/zyplm) that doesn'
 
 You can find already exported gerbers in the project repository.
 
+## YDKB-C 1.0
+
+The footprint used for Micro-USB is USB_Mini_B_Female_548190519.kicad_mod from digikey.
+
 * [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
