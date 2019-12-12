@@ -18,10 +18,10 @@ You can find already exported gerbers in the project repository.
 
 Target board: https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
 
+Basically the same components that are used in [nRFMicro](https://github.com/joric/nrfmicro):
+
 * USB-C connector is MC-372 16-pin ([$0.19 for 1 pcs](https://www.aliexpress.com/item//32840308311.html))
 * MicroUSB connector (optional) is 5P 4Legs ([$0.46 for 10 pcs](https://www.aliexpress.com/item//32868434389.html))
 * Resistors are 5.1K in 0603 packages ([$0.61 for 100 pcs](https://www.aliexpress.com/item//32847135098.html))
-
-Basically the same components that are used in [nRFMicro](https://github.com/joric/nrfmicro).
 
 The footprint used for Mini-USB is `USB_Mini_B_Female_548190519.kicad_mod` from digikey.
