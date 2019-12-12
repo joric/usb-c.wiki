@@ -12,13 +12,13 @@ No boards are tested yet, so no warranty whatsoever.
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-I've published my design on the site so you don't need to download anything:
+It's published on the site so you don't need to download anything, $0.70 for 4 boards with shipping:
 
 * https://pcbs.io/share/zyplm
 
 ## OSHPark
 
-You could try using [OSHPark](https://oshpark.com/), it could be faster but more expensive. Use gerbers from the project repository. OSHPark charges just $0.85 for 3 boards.
+You could try using [OSHPark](https://oshpark.com/), it could be faster but more expensive. Use gerbers from the project repository. OSHPark charges just $0.85 for 3 boards, including shipping.
 
 * [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
 
