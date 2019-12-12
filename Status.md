@@ -1,1 +1,1 @@
-* 2019-12-12 Made YDKB-C 1.0. Ordered at PCBS.io and OSHpark to compare.
+* 2019-12-12 Made YDKB-C 1.0. Ordered at PCBS.io ($0.70) and OSHpark ($0.85) to compare.
