@@ -39,3 +39,7 @@ Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
+
+## References
+
+* https://imgur.com/a/fY6lVmt (YDKB controller pictures)
