@@ -16,7 +16,7 @@ You can find already exported gerbers in the project repository.
 
 ## YDKB-C 1.0
 
-USB-C converter board for the YDKB HHKB BLE controller by Yangdigi: https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
+USB-C converter board for the YDKB HHKB BLE: https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
 
 * USB-C connector is MC-372 16-pin ([$0.19 for 1 pcs](https://www.aliexpress.com/item//32840308311.html))
 * MicroUSB connector (optional) is 5P 4Legs ([$0.46 for 10 pcs](https://www.aliexpress.com/item//32868434389.html))
