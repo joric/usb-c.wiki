@@ -32,7 +32,7 @@ You could try using [OSHPark](https://oshpark.com/), it could be faster but more
 
 ## Modification
 
-Mind that [PCBS.io](https://pcbs.io/share/zyplm) doesn't support oval plated slots and edge cuts.
+Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for PCBS.io:
 
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
