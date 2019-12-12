@@ -20,7 +20,7 @@ The Mini-USB footprint is modified `USB_Mini_B_Female_548190519.kicad_mod` from 
 
 ### PCBS.io
 
-Boards published on the site so you don't need to download anything. $0.70 for 4 boards with shipping. It might take a while though (9-20 days fabrication, 12-60 days shipping).
+Boards published on [PCBS.io](https://pcbs.io) so you don't need to download anything. $0.70 for 4 boards with shipping. It might take a while though (9-20 days fabrication, 12-60 days shipping).
 
 * https://pcbs.io/share/zyplm
 * [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
