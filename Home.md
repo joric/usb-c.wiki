@@ -6,13 +6,7 @@ No boards are tested yet, so no warranty whatsoever.
 
 ## PCBS.io
 
-[PCBS.io](https://pcbs.io/share/zyplm) is the cheapest manufacturer but it doesn't support oval plated slots and edge cuts layer.
-
-* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
-* enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
-* (drill file) enable "PTH and NPTH in a single file"
-
-It's published on the site so you don't need to download anything. $0.70 for 4 boards with shipping. It might take a while though (9-20 days fabrication, 12-60 days shipping).
+Boards published on the site so you don't need to download anything. $0.70 for 4 boards with shipping. It might take a while though (9-20 days fabrication, 12-60 days shipping).
 
 * https://pcbs.io/share/zyplm
 
