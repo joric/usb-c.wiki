@@ -42,9 +42,9 @@ Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for
 
 ## References
 
-* https://imgur.com/a/fY6lVmt (YDKB controller pictures)
-* [Alternative Controller for HHKB](https://geekhack.org/index.php?topic=12047.msg2842820#msg2842820) (geekhack)
-* [HHKB BLE/USB Mod. No big ass. Nice look as original.](https://redd.it/be71vx) (reddit)
-* [HHKB BLE MOD (Bluetooth 4.0 - YANG Module from KBDFAN)](https://redd.it/ct7h0w) (reddit)
+* https://imgur.com/a/fY6lVmt (album on Imgur)
+* [Alternative Controller for HHKB](https://geekhack.org/index.php?topic=12047.msg2842820#msg2842820) (GeekHack)
+* [HHKB BLE/USB Mod. No big ass. Nice look as original.](https://redd.it/be71vx) (Reddit)
+* [HHKB BLE MOD (Bluetooth 4.0 - YANG Module from KBDFAN)](https://redd.it/ct7h0w) (Reddit)
 * [USB type C connector board for TMK Alt HHKB board](https://github.com/manisteinn/usb-type-c-hhkb) (GitHub)
 
