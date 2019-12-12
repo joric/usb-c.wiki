@@ -12,6 +12,6 @@ I've uploaded test gerbers to [PCBS.io](https://www.pcbs.io/) (https://pcbs.io/s
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-You can find already exported gerbers in the repository.
+You can find already exported gerbers in the project repository.
 
 * [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
