@@ -12,6 +12,10 @@ No boards are tested yet, so no warranty whatsoever.
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
+I've published my design on the site so you don't need to download anything:
+
+* https://pcbs.io/share/zyplm
+
 ## OSHPark
 
 You could try using [OSHPark](https://oshpark.com/), it could be faster but more expensive. Use gerbers from the project repository. OSHPark charges just $0.85 for 3 boards.
