@@ -4,9 +4,9 @@ Welcome to the usb-c wiki!
 
 No boards are tested yet, so no warranty whatsoever.
 
-## Gerbers
+## PCBS.io
 
-Mind that [PCBS.io](https://pcbs.io/share/zyplm) that doesn't support oval plated slots and edge cuts.
+[PCBS.io](https://pcbs.io/share/zyplm) is the cheapest but it doesn't support oval plated slots and edge cuts.
 
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
