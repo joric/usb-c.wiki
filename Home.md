@@ -27,3 +27,5 @@ USB-C riser board uses basically the same components that are used in [nRFMicro]
 * Resistors are 5.1K in 0603 packages ([$0.61 for 100 pcs](https://www.aliexpress.com/item//32847135098.html))
 
 The Mini-USB footprint is modified `USB_Mini_B_Female_548190519.kicad_mod` from digikey.
+
+Also see https://github.com/joric/nrfmicro/wiki/Status#pcbsio-plot-options
