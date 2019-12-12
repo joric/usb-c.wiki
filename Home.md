@@ -18,7 +18,7 @@ It's published on the site so you don't need to download anything. $0.70 for 4 b
 
 ## OSHPark
 
-You could try using [OSHPark](https://oshpark.com/), it could be faster but more expensive. Use gerbers from the project repository. OSHPark charges just $0.85 for 3 boards, including shipping. Shipping takes about a month.
+You could try using [OSHPark](https://oshpark.com/), it could be faster but more expensive. Use gerbers from the project repository. OSHPark charges just $0.85 for 3 boards, including shipping. Shipping takes a month.
 
 * [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
 
