@@ -16,6 +16,8 @@ USB-C riser board uses basically the same components that are used in [nRFMicro]
 
 The Mini-USB footprint is modified `USB_Mini_B_Female_548190519.kicad_mod` from digikey.
 
+I used multiple drills to make oblong holes because PCBS.io doesn't support oval plated slots.
+
 ### PCBS.io
 
 Boards published on the site so you don't need to download anything. $0.70 for 4 boards with shipping. It might take a while though (9-20 days fabrication, 12-60 days shipping).
