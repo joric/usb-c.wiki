@@ -12,7 +12,11 @@ No boards are tested yet, so no warranty whatsoever.
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-You can find already exported gerbers in the project repository.
+## OSHPark
+
+You could try using OSHPark, it could be faster but more expensive. Use gerbers from the project repository.
+
+* [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
 
 ## YDKB-C 1.0
 
