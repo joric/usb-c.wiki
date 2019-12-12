@@ -14,7 +14,7 @@ No boards are tested yet, so no warranty whatsoever.
 
 ## OSHPark
 
-You could try using OSHPark, it could be faster but more expensive. Use gerbers from the project repository.
+You could try using OSHPark, it could be faster but more expensive. Use gerbers from the project repository. OSHPark charges just $0.85 for 3 boards.
 
 * [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
 
