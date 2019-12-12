@@ -4,14 +4,6 @@ Welcome to the usb-c wiki!
 
 No boards are tested yet, so no warranty whatsoever.
 
-## Modification
-
-Mind that [PCBS.io](https://pcbs.io/share/zyplm) doesn't support oval plated slots and edge cuts.
-
-* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
-* enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
-* (drill file) enable "PTH and NPTH in a single file"
-
 ## YDKB-C 1.0
 
 Target board: https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
@@ -35,3 +27,11 @@ Boards published on the site so you don't need to download anything. $0.70 for 4
 You could try using [OSHPark](https://oshpark.com/), it could be faster but more expensive. Use gerbers from the project repository. OSHPark charges just $0.85 for 3 boards, including shipping. Shipping takes a month.
 
 * [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
+
+## Modification
+
+Mind that [PCBS.io](https://pcbs.io/share/zyplm) doesn't support oval plated slots and edge cuts.
+
+* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
+* enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
+* (drill file) enable "PTH and NPTH in a single file"
