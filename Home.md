@@ -44,6 +44,7 @@ Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for
 
 ## References
 
+* https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
 * https://imgur.com/a/fY6lVmt (album on Imgur, lots of pictures)
 * [Alternative Controller for HHKB](https://geekhack.org/index.php?topic=12047.msg2842820#msg2842820) (GeekHack)
 * [HHKB BLE/USB Mod. No big ass. Nice look as original.](https://redd.it/be71vx) (Reddit)
