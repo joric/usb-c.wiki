@@ -10,6 +10,7 @@ I use multiple drills to make oblong holes because PCBS.io doesn't support plate
 
 Target board: https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
 
+### Bill of materials
 USB-C riser board uses basically the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
 
 * USB-C connector is MC-372 16-pin ([$0.19 for 1 pcs](https://www.aliexpress.com/item//32840308311.html))
