@@ -8,7 +8,7 @@ I use multiple drills to make oblong holes because PCBS.io doesn't support plate
 
 ## Hasu
 
-Hasu makes his own riser boards now, I have no intention to interfere (well, maybe later). Battery life on Hasu controllers was pretty abysmal last time I checked (Hasu works for about 2 days on 2500 mAh, YDKB works for 9 days with the same battery and the same use case).
+Hasu makes his own riser boards now, I have no intention to interfere (well, maybe later). Battery life on Hasu controllers was pretty abysmal last time I checked (Hasu works for about 2 days with a 2500 mAh battery, YDKB works for 9 days with the same battery and the same use case).
 
 * [[TMK] HHKB Alt Controller with USB Type-C connector](https://geekhack.org/index.php?topic=103495.0) (GeekHack)
 
