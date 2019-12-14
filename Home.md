@@ -6,6 +6,12 @@ No boards are tested yet, so no warranty whatsoever.
 
 I use multiple drills to make oblong holes because PCBS.io doesn't support plated slots.
 
+## Hasu
+
+Hasu makes his own riser boards now, I have no intention to clone it (well, maybe later). Battery life on Hasu controllers is still pretty abysmal (about 32 hours on 2500 mAh, comparing with 10 days on YDKB with the same battery).
+
+* [[TMK] HHKB Alt Controller with USB Type-C connector](https://geekhack.org/index.php?topic=103495.0) (GeekHack)
+
 ## YDKB-C 1.0
 
 Target board: https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
