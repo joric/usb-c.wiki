@@ -12,7 +12,7 @@ Hasu makes his own riser boards now, I have no intention to interfere (well, may
 
 * [[TMK] HHKB Alt Controller with USB Type-C connector](https://geekhack.org/index.php?topic=103495.0) (GeekHack)
 
-There's also a 3-rd party USB-C riser board for Hasu by [manistein](https://github.com/manisteinn):
+There's also a 3-rd party USB-C riser board for Hasu controller by [manistein](https://github.com/manisteinn):
 
 * [USB type C connector board for TMK Alt HHKB board](https://github.com/manisteinn/usb-type-c-hhkb) (GitHub)
 
