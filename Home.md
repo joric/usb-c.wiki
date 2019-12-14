@@ -26,7 +26,7 @@ Current version: YDKB-C 1.0
 
 Target board: YDKB Controller (HHKB BLE MOD upgrade module) by [yangdigi](https://github.com/yangdigi).
 
-* https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
+* https://kbdfans.com/products/hhkb-ble-mod-upgrade-module ($65 with shipping)
 
 ### Bill of materials
 USB-C riser board uses basically the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
