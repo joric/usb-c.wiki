@@ -20,7 +20,9 @@ If you like MicroUSB more than USB-C (I do) you can just replace MiniUSB with Mi
 
 * [Hasu controller with MicroUSB in place of MiniUSB](https://imgur.com/a/aZIS1) (Imgur)
 
-## YDKB-C 1.0
+## YDKB
+
+Current version: YDKB-C 1.0
 
 Target board: https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
 
