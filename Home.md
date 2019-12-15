@@ -8,7 +8,7 @@ I use multiple drills to make oblong holes because PCBS.io doesn't support plate
 
 ## Hasu
 
-Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu controllers was pretty abysmal last time I checked (Hasu worked for about 2 days with a 2500 mAh battery, YDKB works for 10 days with the same battery and the same use case). There's also a 3-rd party USB-C riser board for the Hasu controller by [manistein](https://github.com/manisteinn). Also if you like MicroUSB more than USB-C (I do) you can just replace MiniUSB with MicroUSB (Hasu controller uses SMD footprint, YDKB uses TH).
+Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu controllers was pretty abysmal last time I checked (Hasu worked for about 2 days with a 2500 mAh battery, YDKB works for 10 days with the same battery and the same use case). There's also a 3-rd party USB-C riser board for the Hasu controller by [manistein](https://github.com/manisteinn). Also if you like MicroUSB more than USB-C (I do) you can just replace MiniUSB with MicroUSB (Hasu controller has compatible SMD footprint, while YDKB uses TH).
 
 * [[TMK] HHKB Alt Controller with USB Type-C connector](https://geekhack.org/index.php?topic=103495.0) (GeekHack)
 * [USB type C connector board for TMK Alt HHKB board](https://github.com/manisteinn/usb-type-c-hhkb) (GitHub)
