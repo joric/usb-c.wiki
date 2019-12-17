@@ -42,6 +42,13 @@ You could try using [OSHPark](https://oshpark.com/), it could be faster. Use ger
 * https://oshpark.com/shared_projects/iPC3addC
 * [ydkb-c-1.0-pcbs-io-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-pcbs-io-gerbers.zip)
 
+#### Shipping log
+
+Manufacturer | Cost | Paid | Panelized | Shipped | Received
+---|--:|:-:|:-:|:-:|:-:
+PCBS.io|$3.70|2019-12-12| - | - | -
+OSHPark|$3.85|2019-12-12|2019-12-13|2019-12-17| -
+
 ## Modification
 
 Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for PCBS.io:
