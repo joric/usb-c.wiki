@@ -28,26 +28,27 @@ USB-C riser board uses basically the same components as in [nRFMicro](https://gi
 MiniUSB footprint is a modified `USB_Mini_B_Female_548190519.kicad_mod` from digikey.
 
 ### PCB manufacturers
-#### PCBS.io
-
-Boards published on [PCBS.io](https://pcbs.io) so you don't need to download anything. $0.70 for 4 boards with international shipping. It might take a while though (9-20 days fabrication, 12-60 days shipping).
-
-* https://pcbs.io/share/zyplm
-* [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
 
 #### OSHPark
 
 You could try using [OSHPark](https://oshpark.com/), it could be faster. Use gerbers from the project repository. OSHPark charges just $0.85 for 3 boards, including international shipping (takes about a month).
 
 * https://oshpark.com/shared_projects/iPC3addC
+* [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
+
+#### PCBS.io
+
+Boards published on [PCBS.io](https://pcbs.io) so you don't need to download anything. $0.70 for 4 boards with international shipping. It might take a while though (9-20 days fabrication, 12-60 days shipping).
+
+* https://pcbs.io/share/zyplm
 * [ydkb-c-1.0-pcbs-io-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-pcbs-io-gerbers.zip)
 
 #### Shipping log
 
 Manufacturer | Cost | Paid | Panelized | Shipped | Received
 ---|--:|:-:|:-:|:-:|:-:
-PCBS.io|$3.70|2019-12-12| - | - | -
 OSHPark|$3.85|2019-12-12|2019-12-13|2019-12-17| -
+PCBS.io|$3.70|2019-12-12| - | - | -
 
 ## Modification
 
