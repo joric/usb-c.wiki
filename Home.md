@@ -45,7 +45,7 @@ Boards are published on [PCBS.io](https://pcbs.io) so you don't need to download
 
 #### Shipping log
 
-Manufacturer | Cost | Paid | Panelized | Shipped | Received
+Manufacturer | Cost | Paid | Assigned | Shipped | Received
 ---|--:|:-:|:-:|:-:|:-:
 OSHPark|$3.85|2019-12-12|2019-12-13|2019-12-17| -
 PCBS.io|$3.70|2019-12-12| - | - | -
