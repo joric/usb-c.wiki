@@ -31,14 +31,14 @@ MiniUSB footprint is a modified `USB_Mini_B_Female_548190519.kicad_mod` from dig
 
 #### OSHPark
 
-You could try using [OSHPark](https://oshpark.com/). Use gerbers from the project repository. OSHPark charges just $0.85 for 3 boards, including international shipping (untrackable, takes about a month).
+OSHPark charges just $0.85 for 3 boards with a purple mask, including international shipping (untrackable, takes about a month).
 
 * https://oshpark.com/shared_projects/iPC3addC
 * [ydkb-c-1.0-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-gerbers.zip)
 
 #### PCBS.io
 
-Boards are published on [PCBS.io](https://pcbs.io) so you don't need to download anything. $0.70 for 4 boards with international shipping. It might take a while though (9-20 days fabrication, 12-60 days shipping).
+PCBS.io charges $0.70 for 4 boards with black mask, including international shipping. It might take a while (9-20 days fabrication, 12-60 days shipping).
 
 * https://pcbs.io/share/zyplm
 * [ydkb-c-1.0-pcbs-io-gerbers.zip](https://github.com/joric/usb-c/raw/master/ydkb/gerbers/ydkb-c-1.0-pcbs-io-gerbers.zip)
