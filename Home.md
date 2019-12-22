@@ -19,7 +19,7 @@ Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu contro
 Current version: 1.0. Target board: [YDKB Controller (HHKB BLE MOD upgrade module)](https://kbdfans.com/products/hhkb-ble-mod-upgrade-module) by [yangdigi](https://github.com/yangdigi).
 
 ### Bill of materials
-USB-C riser board uses basically the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
+USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
 
 * USB-C connector is MC-372 16-pin ([$0.19 for 1 pcs](https://www.aliexpress.com/item//32840308311.html))
 * MicroUSB connector (optional) is 5P 4Legs ([$0.46 for 10 pcs](https://www.aliexpress.com/item//32868434389.html))
