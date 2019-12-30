@@ -30,7 +30,7 @@ Also the mount seem better than mine, I totally overlooked there's a smal leaf t
 
 ![](https://i.imgur.com/bUVpESi.jpg)
 
-I probably should redo the board from the scratch.
+I probably should redo the board from scratch.
 
 ### Bill of materials
 USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
