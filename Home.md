@@ -61,7 +61,7 @@ PCBS.io charges $0.70 for 4 boards with black mask, including international ship
 
 Manufacturer | Total | Paid | Panelized | Shipped | Received
 ---|--:|:-:|:-:|:-:|:-:
-OSHPark|$0.85|2019-12-12|2019-12-13|2019-12-17| -
+OSHPark|$0.85|2019-12-12|2019-12-13|2019-12-17| 2020-01-13
 PCBS.io|$0.70|2019-12-12|2019-12-22|2019-12-30| -
 
 ## Modification
