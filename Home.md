@@ -28,7 +28,7 @@ The main concern is that the shop seems to only ship to mainland China shipping 
 
 Also the mount seem better than mine, I totally overlooked there's a smal leaf that's soldered to through hole D+ and D- mounts, not the SMD version as mine. It could be much easier to solder this way.
 
-![](https://i.imgur.com/bUVpESi.jpg)
+![](https://i.imgur.com/9Ngmqyh.jpg)
 
 I probably should redo the board from scratch.
 
