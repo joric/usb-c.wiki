@@ -32,7 +32,7 @@ Also the mount seem better than mine, I totally overlooked there's a smal leaf t
 
 I probably should redo the board from scratch.
 
-Asked yangdigi about design of his board, maybe he answers, I don't know:
+Asked yangdigi about his design of the riser board, maybe he answers, I don't know:
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/ct7h0w/hhkb_ble_mod_bluetooth_40_yang_module_from_kbdfan/feathvl/
 
