@@ -41,6 +41,10 @@ USB-C riser board uses the same components as in [nRFMicro](https://github.com/j
 * USB-C connector is MC-372 16-pin ([$0.19 for 1 pcs](https://www.aliexpress.com/item//32840308311.html))
 * Resistors are 5.1K in 0603 packages, need 2 pcs ([$0.61 for 100 pcs](https://www.aliexpress.com/item//32847135098.html))
 
+## My riser boards
+
+Obsolete, moved to [[Archive]].
+
 ## References
 
 * https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
