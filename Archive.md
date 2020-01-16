@@ -5,10 +5,10 @@ These boards are obsolete and not recommended for ordering.
 YDKB HHKB BLE USB Type-C converter board
 
 ### Front
-![](ydkb/front.png)
+![](https://github.com/joric/usb-c/raw/master/ydkb/front.png)
 
 ### Back
-![](ydkb/back.png)
+![](https://github.com/joric/usb-c/raw/master/ydkb/back.png)
 
 ### Bill of materials
 
