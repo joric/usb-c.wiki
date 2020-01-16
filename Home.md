@@ -40,6 +40,8 @@ Yangdigi answered! You can download YDKB original gerber from the releases secti
 
 * [USB_C.for.HHKB_BLE.Gerber.zip](https://github.com/joric/usb-c/releases/download/original/USB_C.for.HHKB_BLE.Gerber.zip)
 
+* [Shared PCB on OSHPark](https://oshpark.com/projects/W2ZRWI3r)
+
 ### Bill of materials
 USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
 
