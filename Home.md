@@ -36,7 +36,9 @@ Asked yangdigi about his design of the riser board, maybe he answers, I don't kn
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/ct7h0w/hhkb_ble_mod_bluetooth_40_yang_module_from_kbdfan/feathvl/
 
-Yangdigi answered! You can download YDKB original gerber from the releases section, or order directly from OSHpark:
+#Yangdigi answered! 
+
+You can download YDKB original gerber from the releases section, or order directly from OSHpark:
 
 * [USB_C.for.HHKB_BLE.Gerber.zip](https://oshpark.com/projects/W2ZRWI3r)
 
