@@ -18,7 +18,11 @@ Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu contro
 
 Target board: [YDKB Controller (HHKB BLE MOD upgrade module)](https://kbdfans.com/products/hhkb-ble-mod-upgrade-module) by [yangdigi](https://github.com/yangdigi). Current version: 1.0.
 
-### Riser board
+### Original riser board
+
+You can download YDKB original gerber from the releases section, or order directly from OSHpark:
+
+* [USB_C.for.HHKB_BLE.Gerber.zip](https://oshpark.com/projects/W2ZRWI3r)
 
 Appears that the YDKB shop on Taobao does sell the components for the raiser board, or will even attach it to a new one if you are buying together:
 
@@ -31,16 +35,6 @@ The main concern is that the shop seems to only ship to mainland China shipping 
 Also the mount seem better than mine, I totally overlooked there's a smal leaf that's soldered to through hole D+ and D- mounts, not the SMD version as mine. It could be much easier to solder this way.
 
 I probably should redo the board from scratch.
-
-Asked yangdigi about his design of the riser board, maybe he answers, I don't know:
-
-* https://www.reddit.com/r/MechanicalKeyboards/comments/ct7h0w/hhkb_ble_mod_bluetooth_40_yang_module_from_kbdfan/feathvl/
-
-# Yangdigi answered! 
-
-You can download YDKB original gerber from the releases section, or order directly from OSHpark:
-
-* [USB_C.for.HHKB_BLE.Gerber.zip](https://oshpark.com/projects/W2ZRWI3r)
 
 ### Bill of materials
 USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
