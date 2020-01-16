@@ -1,4 +1,14 @@
-These boards are obsolete and not recommended for ordering
+These boards are obsolete and not recommended for ordering.
+
+## YDKB-C
+
+YDKB HHKB BLE USB Type-C converter board
+
+### Front
+![](ydkb/front.png)
+
+### Back
+![](ydkb/back.png)
 
 ### Bill of materials
 
