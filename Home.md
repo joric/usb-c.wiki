@@ -34,10 +34,6 @@ Appears that the YDKB shop on Taobao does sell the components for the raiser boa
 
 The main concern is that the shop seems to only ship to mainland China shipping addresses so you would have to use some sort of parcel forwarding service.
 
-Also the mount seem better than mine, I totally overlooked there's a smal leaf that's soldered to through hole D+ and D- mounts, not the SMD version as mine. It could be much easier to solder this way.
-
-I probably should redo the board from scratch.
-
 ### Bill of materials
 
 USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
