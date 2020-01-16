@@ -1,4 +1,4 @@
-These boards are obsolete and not recommended for ordering.
+These boards are obsolete, hard to solder and not recommended for ordering.
 
 ## YDKB-C
 
