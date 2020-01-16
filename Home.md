@@ -28,6 +28,8 @@ Appears that the YDKB shop on Taobao does sell the components for the raiser boa
 
 ![](https://i.imgur.com/hWbP4ef.jpg)
 
+(3-rd pin isn't really connected, only D-/D+ and upper GND and VBUS pins are used.)
+
 * https://item.taobao.com/item.htm?spm=2013.1.0.0.15896804B9sfxt&id=600934489355
 
 The main concern is that the shop seems to only ship to mainland China shipping addresses so you would have to use some sort of parcel forwarding service.
