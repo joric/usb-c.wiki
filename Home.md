@@ -26,13 +26,15 @@ You can download YDKB original gerber from the releases section, or order direct
 
 Appears that the YDKB shop on Taobao does sell the components for the raiser board, or will even attach it to a new one if you are buying together:
 
-![](https://i.imgur.com/hWbP4ef.jpg)
-
-(The 3.0V pin isn't really connected, only D-/D+ and upper GND and VCC pins are used.)
-
 * https://item.taobao.com/item.htm?spm=2013.1.0.0.15896804B9sfxt&id=600934489355
 
 The main concern is that the shop seems to only ship to mainland China shipping addresses so you would have to use some sort of parcel forwarding service.
+
+### Pictures
+
+![](https://i.imgur.com/hWbP4ef.jpg)
+
+(The 3.0V pin isn't really connected, only D-/D+ and upper GND and VCC pins are used.)
 
 ### Bill of materials
 
