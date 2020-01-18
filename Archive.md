@@ -1,5 +1,9 @@
 These boards are obsolete, hard to solder and not recommended for ordering.
 
+No boards are tested yet, so no warranty whatsoever.
+
+I use multiple drills to make oblong holes because PCBS.io doesn't support plated slots.
+
 ## YDKB-C
 
 Target board: [YDKB Controller (HHKB BLE MOD upgrade module)](https://kbdfans.com/products/hhkb-ble-mod-upgrade-module) by [yangdigi](https://github.com/yangdigi). Current version: 1.0.
