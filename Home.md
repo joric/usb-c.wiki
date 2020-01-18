@@ -1,11 +1,5 @@
 Welcome to the usb-c wiki!
 
-## Disclaimer
-
-No boards are tested yet, so no warranty whatsoever.
-
-I use multiple drills to make oblong holes because PCBS.io doesn't support plated slots.
-
 ## Hasu
 
 Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu controllers was pretty abysmal last time I checked (Hasu worked for about 2 days with a 2500 mAh battery, YDKB works for 10 days with the same battery and the same use case). There's also a 3-rd party USB-C riser board for the Hasu controller by [manistein](https://github.com/manisteinn). Also if you like MicroUSB more than USB-C (I do) you can just replace MiniUSB with MicroUSB (Hasu controller has compatible SMD footprint, YDKB uses TH).
