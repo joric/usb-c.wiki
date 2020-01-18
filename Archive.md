@@ -4,6 +4,8 @@ These boards are obsolete, hard to solder and not recommended for ordering.
 
 YDKB HHKB BLE USB Type-C converter board
 
+Target board: [YDKB Controller (HHKB BLE MOD upgrade module)](https://kbdfans.com/products/hhkb-ble-mod-upgrade-module) by [yangdigi](https://github.com/yangdigi). Current version: 1.0.
+
 ### Front
 ![](https://github.com/joric/usb-c/raw/master/ydkb/front.png)
 
