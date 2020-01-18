@@ -16,10 +16,6 @@ Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu contro
 
 ## YDKB
 
-Target board: [YDKB Controller (HHKB BLE MOD upgrade module)](https://kbdfans.com/products/hhkb-ble-mod-upgrade-module) by [yangdigi](https://github.com/yangdigi). Current version: 1.0.
-
-### Original riser board
-
 You can download YDKB original gerber from the releases section, or order directly from OSHpark:
 
 * [USB_C.for.HHKB_BLE.Gerber.zip](https://oshpark.com/projects/W2ZRWI3r)
