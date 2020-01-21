@@ -39,7 +39,7 @@ Obsolete, moved to [[Archive]].
 
 ## Pictures
 
-### 6-pin USB-C connector (power only)
+### 6-pin USB-C connector (power only) vs MicroUSB
 
 ![](https://i.imgur.com/chY8hEl.jpg)
 
