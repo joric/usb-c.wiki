@@ -61,4 +61,5 @@ See https://www.aliexpress.com/item/32885941456.html
 * [HHKB BLE/USB Mod. No big ass. Nice look as original.](https://redd.it/be71vx) (Reddit)
 * [HHKB BLE MOD (Bluetooth 4.0 - YANG Module from KBDFAN)](https://redd.it/ct7h0w) (Reddit)
 * [USB type C connector board for TMK Alt HHKB board](https://github.com/manisteinn/usb-type-c-hhkb) (USB-C adapter for Hasu, GitHub)
+* https://www.eevblog.com/forum/projects/type-c-in-micro-usb-footprint-(female-connectors)/
 
