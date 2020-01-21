@@ -41,11 +41,13 @@ Obsolete, moved to [[Archive]].
 
 ### 6-pin USB-C connector (power only) vs MicroUSB
 
-![](https://i.imgur.com/chY8hEl.jpg)
-
 See https://www.aliexpress.com/item/32885941456.html
 
+![](https://i.imgur.com/chY8hEl.jpg)
+
 ### 16-pin USB-C vs Micro USB 
+
+See https://www.aliexpress.com/item/32840308311.html
 
 ![](https://i.imgur.com/o8kOyEo.jpg)
 
