@@ -37,6 +37,22 @@ USB-C riser board uses the same components as in [nRFMicro](https://github.com/j
 
 Obsolete, moved to [[Archive]].
 
+## Pictures
+
+### 6-pin USB-C connector (power only)
+
+![](https://i.imgur.com/chY8hEl.jpg)
+
+See https://www.aliexpress.com/item/32885941456.html
+
+### 16-pin USB-C vs Micro USB 
+
+![](https://i.imgur.com/o8kOyEo.jpg)
+
+### 16-pin USB-C vs Micro USB (macro)
+
+![](https://i.imgur.com/Ix8WZAA.jpg)
+
 ## References
 
 * https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
