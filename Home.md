@@ -13,7 +13,7 @@ Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu contro
 You can download YDKB original gerber from the releases section, or order directly from OSHpark:
 
 * [USB_C.for.HHKB_BLE.Gerber.zip](https://github.com/joric/usb-c/releases/download/original/USB_C.for.HHKB_BLE.Gerber.zip) (original gerber files, hosted on github)
-* https://oshpark.com/projects/W2ZRWI3r (OSHPark shared board, $1.30 for 3 pcs including shipping)
+* https://oshpark.com/projects/W2ZRWI3r (OSHPark, $1.30 for 3 pcs including shipping)
 
 Gerbers are provided by Yang himself in this thread:
 
