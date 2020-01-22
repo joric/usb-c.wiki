@@ -15,6 +15,10 @@ You can download YDKB original gerber from the releases section, or order direct
 * [USB_C.for.HHKB_BLE.Gerber.zip](https://github.com/joric/usb-c/releases/download/original/USB_C.for.HHKB_BLE.Gerber.zip)
 * https://oshpark.com/projects/W2ZRWI3r
 
+Gerbers are provided by Yang himself in this thread:
+
+* https://geekhack.org/index.php?topic=12047.msg2853811#msg2853811
+
 Appears that the YDKB shop on Taobao does sell the components for the raiser board, or will even attach it to a new one if you are buying together:
 
 * https://item.taobao.com/item.htm?spm=2013.1.0.0.15896804B9sfxt&id=600934489355
