@@ -19,6 +19,15 @@ Gerbers are provided by Yang himself in this thread:
 
 * https://geekhack.org/index.php?topic=12047.msg2853811#msg2853811
 
+### Bill of materials
+
+USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
+
+* USB-C connector is MC-372 16-pin ([$0.19 for 1 pcs](https://www.aliexpress.com/item//32840308311.html))
+* Resistors are 5.1K in 0603 packages, need 2 pcs ([$0.61 for 100 pcs](https://www.aliexpress.com/item//32847135098.html))
+
+### Taobao
+
 Appears that the YDKB shop on Taobao does sell the components for the raiser board, or will even attach it to a new one if you are buying together:
 
 * https://item.taobao.com/item.htm?spm=2013.1.0.0.15896804B9sfxt&id=600934489355
@@ -30,13 +39,6 @@ The main concern is that the shop seems to only ship to mainland China shipping 
 ![](https://i.imgur.com/hWbP4ef.jpg)
 
 (The 3.0V pin isn't really connected, only D-/D+ and upper GND and VCC pins are used.)
-
-### Bill of materials
-
-USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
-
-* USB-C connector is MC-372 16-pin ([$0.19 for 1 pcs](https://www.aliexpress.com/item//32840308311.html))
-* Resistors are 5.1K in 0603 packages, need 2 pcs ([$0.61 for 100 pcs](https://www.aliexpress.com/item//32847135098.html))
 
 ## My ydkb-c riser board
 
