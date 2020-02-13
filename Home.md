@@ -17,6 +17,8 @@ You can download YDKB original gerber from the releases section, or order direct
 
 ![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/913cee9ae919566f2b8cd86c1b49ee9a.png) ![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/1bf76128e0ddc1448d4b9718c1fdc588.png)
 
+![](https://i.imgur.com/hEz4A9r.jpg)
+
 Gerbers are provided by Yang himself in this thread:
 
 * https://geekhack.org/index.php?topic=12047.msg2853811#msg2853811
