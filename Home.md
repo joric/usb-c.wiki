@@ -27,6 +27,8 @@ Gerbers are provided by Yang himself in this thread:
 
 ![](https://i.imgur.com/hEz4A9r.jpg)
 
+You solder them in 5 points (two points in the middle and three points at the bottom) using short 0.5mm pins.
+
 ### Bill of materials
 
 USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
