@@ -15,7 +15,7 @@ You can download YDKB original gerber from the releases section, or order direct
 * https://oshpark.com/projects/W2ZRWI3r (OSHPark, $1.30 for 3 pcs including shipping)
 * [USB_C.for.HHKB_BLE.Gerber.zip](https://github.com/joric/usb-c/releases/download/original/USB_C.for.HHKB_BLE.Gerber.zip) (original gerber files, hosted on github)
 
-**Warning! 1.6mm PCB are barely work I definilely recommend 0.8mm PCB for that but it might be problematic (OSHpark doesn't make 0.8mm)**
+**Warning! 1.6mm PCB are way too tall, I definilely recommend 0.8mm PCB for that but it might be problematic (OSHpark doesn't make 0.8mm)**
 
 ![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/913cee9ae919566f2b8cd86c1b49ee9a.png) ![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/1bf76128e0ddc1448d4b9718c1fdc588.png)
 
