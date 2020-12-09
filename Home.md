@@ -27,6 +27,8 @@ Gerbers are provided by Yang himself in this thread:
 
 #### Complete boards from OSHPark
 
+Order 0.8 mm PCBs only!
+
 ![](https://i.imgur.com/hEz4A9r.jpg)
 
 ### Bill of materials
