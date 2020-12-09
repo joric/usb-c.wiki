@@ -6,12 +6,6 @@ I use multiple drills to make oblong holes because PCBS.io doesn't support plate
 
 Target board: [YDKB Controller (HHKB BLE MOD upgrade module)](https://kbdfans.com/products/hhkb-ble-mod-upgrade-module) by [yangdigi](https://github.com/yangdigi). Current version: 1.0.
 
-### Front
-![](https://github.com/joric/usb-c/raw/master/ydkb/front.png)
-
-### Back
-![](https://github.com/joric/usb-c/raw/master/ydkb/back.png)
-
 ### Bill of materials
 
 USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
