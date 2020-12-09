@@ -1,6 +1,4 @@
-These boards are obsolete, hard to solder and not recommended for ordering.
-
-No boards are tested yet, so no warranty whatsoever.
+These boards are obsolete, very hard to solder and overall just awful, so do not order.
 
 I use multiple drills to make oblong holes because PCBS.io doesn't support plated slots.
 
