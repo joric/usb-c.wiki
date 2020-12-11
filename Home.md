@@ -7,7 +7,7 @@ You can download YDKB original gerber from the releases section, or order direct
 * https://oshpark.com/projects/W2ZRWI3r (OSHPark, $1.30 for 3 pcs including shipping)
 * [USB_C.for.HHKB_BLE.Gerber.zip](https://github.com/joric/usb-c/releases/download/original/USB_C.for.HHKB_BLE.Gerber.zip) (original gerber files, hosted on github)
 
-**Warning! 1.6mm PCBs are way too tall, I definitely recommend 0.8mm PCBs (OSHpark makes 0.8mm PCBs as well)**
+**Warning! 1.6mm PCBs are way too tall, use 0.8mm PCBs only (OSHpark makes 0.8mm PCBs as well)**
 
 You solder them in 5 points (two points in the middle and three points at the bottom) using short 0.5mm pins.
 
