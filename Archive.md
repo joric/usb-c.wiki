@@ -43,7 +43,4 @@ Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-See https://www.aliexpress.com/item/32885941456.html
-
-![](https://i.imgur.com/chY8hEl.jpg)
 
