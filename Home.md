@@ -56,6 +56,18 @@ Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu contro
 * [USB type C connector board for TMK Alt HHKB board](https://github.com/manisteinn/usb-type-c-hhkb) (GitHub)
 * [Hasu controller with MicroUSB in place of MiniUSB](https://imgur.com/a/aZIS1) (Imgur)
 
+## Pictures
+
+### 16-pin USB-C vs Micro USB 
+
+See https://www.aliexpress.com/item/32840308311.html
+
+![](https://i.imgur.com/o8kOyEo.jpg)
+
+### 16-pin USB-C vs Micro USB (macro)
+
+![](https://i.imgur.com/Ix8WZAA.jpg)
+
 ## References
 
 * https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
