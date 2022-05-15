@@ -53,12 +53,3 @@ See https://www.aliexpress.com/item/32885941456.html
 
 ![](https://i.imgur.com/chY8hEl.jpg)
 
-### 16-pin USB-C vs Micro USB 
-
-See https://www.aliexpress.com/item/32840308311.html
-
-![](https://i.imgur.com/o8kOyEo.jpg)
-
-### 16-pin USB-C vs Micro USB (macro)
-
-![](https://i.imgur.com/Ix8WZAA.jpg)
