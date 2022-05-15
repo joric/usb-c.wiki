@@ -75,6 +75,10 @@ There were speculations about 6-pin USB-C connector. This connector is POWER ONL
 
 ![](https://i.imgur.com/CdgiX4f.jpg)
 
+6-pin connector on Aliexpress: https://www.aliexpress.com/item/32885941456.html
+
+![](https://i.imgur.com/chY8hEl.jpg)
+
 ## References
 
 * https://kbdfans.com/products/hhkb-ble-mod-upgrade-module
