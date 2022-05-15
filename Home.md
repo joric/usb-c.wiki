@@ -23,8 +23,6 @@ Order 0.8 mm PCBs only!
 
 ![](https://i.imgur.com/hEz4A9r.jpg)
 
-![tabasco](https://user-images.githubusercontent.com/852547/168483672-65539000-ff63-4625-a96a-23138ddd66b6.jpg)
-
 ### Bill of materials
 
 USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
@@ -57,6 +55,8 @@ Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu contro
 * [Hasu controller with MicroUSB in place of MiniUSB](https://imgur.com/a/aZIS1) (Imgur)
 
 ## Pictures
+
+![tabasco](https://user-images.githubusercontent.com/852547/168483672-65539000-ff63-4625-a96a-23138ddd66b6.jpg)
 
 ### 16-pin USB-C vs Micro USB 
 
