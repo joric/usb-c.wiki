@@ -47,7 +47,7 @@ Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for
 
 ### 6-pin USB-C connector
 
-There were speculations about 6-pin USB-C connector. This connector is POWER ONLY, NO DATA!!! Do not use!
+There were speculations about 6-pin USB-C connector. This connector is POWER ONLY, NO DATA!!! I am not using it.
 
 ![](https://i.imgur.com/CdgiX4f.jpg)
 
