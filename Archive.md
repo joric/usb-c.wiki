@@ -45,7 +45,9 @@ Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for
 
 ## Pictures
 
-### 6-pin USB-C connector (power only) vs MicroUSB
+### 6-pin USB-C connector
+
+This connector is POWER ONLY, NO DATA!!!
 
 ![](https://i.imgur.com/CdgiX4f.jpg)
 
