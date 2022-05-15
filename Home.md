@@ -9,6 +9,8 @@ You can download YDKB original gerber from the releases section, or order direct
 
 **Warning! 1.6mm PCBs are way too tall, use 0.8mm PCBs only (OSHpark makes 0.8mm PCBs as well)**
 
+![tabasco](https://user-images.githubusercontent.com/852547/168483672-65539000-ff63-4625-a96a-23138ddd66b6.jpg)
+
 You solder them in 5 points (two points in the middle and three points at the bottom) using short 0.5mm pins.
 
 ![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/913cee9ae919566f2b8cd86c1b49ee9a.png) ![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/1bf76128e0ddc1448d4b9718c1fdc588.png)
