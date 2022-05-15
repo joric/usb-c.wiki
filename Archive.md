@@ -43,14 +43,6 @@ Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-## Pictures
-
-### 6-pin USB-C connector
-
-There were speculations about 6-pin USB-C connector. This connector is POWER ONLY, NO DATA!!! I am not using it.
-
-![](https://i.imgur.com/CdgiX4f.jpg)
-
 See https://www.aliexpress.com/item/32885941456.html
 
 ![](https://i.imgur.com/chY8hEl.jpg)
