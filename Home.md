@@ -60,8 +60,9 @@ U4: KD25
 U6: HS8836A IPX050041-1
 Y1: (crystal) 80.Z ?
 U1: MEGA32U4 -UM 1820E PH 18205HW
-replaced U4: KDAP / Q1-Q4: A1SHB / NQ4: A79T / U3: H633P, looks like it's HS8836A, waiting for parts.
 ```
+
+replaced U4: KDAP / Q1-Q4: A1SHB / NQ4: A79T / U3: H633P, looks like it's HS8836A, waiting for parts.
 
 ## My ydkb-c riser board
 
