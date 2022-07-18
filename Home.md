@@ -42,6 +42,27 @@ The main concern is that the shop seems to only ship to mainland China shipping 
 
 (The 3.0V pin isn't really connected, only D-/D+ and upper GND and VCC pins are used.)
 
+## Issues
+
+Wired connection suddenly stopped working. Considering Atmega connects to the USB hub, it's the hub.
+
+YDKB Controller BOM:
+
+* Bluetooth is nrf518822, mdbt40 with Adafruit Bluefruit LE UART Friend firmware
+* Battery: 785251 2600 mAh http://www.ebay.com/itm/261625368941
+
+```
+SD1-SD2: B2 (sod-123)
+Q1-Q4: A5SHB
+NQ4: A69T
+U3: G3P
+U4: KD25 
+U6: HS8836A IPX050041-1
+Y1: (crystal) 80.Z ?
+U1: MEGA32U4 -UM 1820E PH 18205HW
+replaced U4: KDAP / Q1-Q4: A1SHB / NQ4: A79T / U3: H633P, looks like it's HS8836A, waiting for parts.
+```
+
 ## My ydkb-c riser board
 
 Obsolete, moved to [[Archive]].
