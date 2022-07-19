@@ -66,6 +66,10 @@ U1: MEGA32U4 -UM 1820E PH 18205HW
 
 replaced U4: KDAP / Q1-Q4: A1SHB / NQ4: A79T / U3: H633P, looks like it's HS8836A, waiting for parts.
 
+* desoldered the hub entirely. seems better this way. nothing overheats. charging works
+* the next logical step would be soldering d+/d- directly to the atmega )
+* or maybe not. I use PD/QC charger maybe it fries D+/D- occasionally. I don't have a spare atmega to replace
+
 ## My ydkb-c riser board
 
 Obsolete, moved to [[Archive]].
