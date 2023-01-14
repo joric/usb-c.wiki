@@ -70,6 +70,8 @@ replaced U4: KDAP / Q1-Q4: A1SHB / NQ4: A79T / U3: H633P, looks like it's HS8836
 * the next logical step would be soldering d+/d- directly to the atmega )
 * or maybe not. I use PD/QC charger maybe it fries D+/D- occasionally. I don't have a spare atmega to replace
 
+**Upd.** replaced HS8836A, didn't help. Had to solder USB directly to Atmega and lose the hub.
+
 ## My ydkb-c riser board
 
 Obsolete, moved to [[Archive]].
