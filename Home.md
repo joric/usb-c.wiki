@@ -72,6 +72,9 @@ replaced U4: KDAP / Q1-Q4: A1SHB / NQ4: A79T / U3: H633P, looks like it's HS8836
 
 **Upd.** replaced HS8836A, didn't help. Had to solder USB directly to Atmega and lose the hub.
 
+![ydkb-pinout](https://user-images.githubusercontent.com/852547/218127192-e8818cfb-d265-42b6-90cd-0f1316efff34.jpg)
+
+
 ## My ydkb-c riser board
 
 Obsolete, moved to [[Archive]].
