@@ -70,9 +70,6 @@ replaced U4: KDAP / Q1-Q4: A1SHB / NQ4: A79T / U3: H633P, looks like it's HS8836
 
 ![ydkb-pinout](https://user-images.githubusercontent.com/852547/218138291-cf4d6b15-530b-4802-bd1a-2d507ca7336d.jpg)
 
-## My ydkb-c riser board
-
-Obsolete, moved to [[Archive]].
 
 ## Hasu
 
