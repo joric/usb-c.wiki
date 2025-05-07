@@ -23,5 +23,6 @@ There were speculations about 6-pin USB-C connector. This connector is POWER ONL
 
 ![](https://i.imgur.com/chY8hEl.jpg)
 
+## References
 
-
+* https://www.eevblog.com/forum/projects/type-c-in-micro-usb-footprint-(female-connectors)/
