@@ -2,6 +2,7 @@
 
 USB-C conversion kit for Logitech MX master 1/2. Closed source, designed by https://www.apolonia.co.uk
  
+* https://www.apolonia.co.uk/posts/MxMaster/
 * https://www.tindie.com/products/33549/ $10
 * https://www.elecrow.com/mx-master-usb-c-conversion-kit.html $15
 
