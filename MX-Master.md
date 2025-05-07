@@ -1,5 +1,5 @@
-There is an USB-C conversion kit for Logitech MX master 1 or 2.
-
+There is an USB-C conversion kit for Logitech MX master 1 or 2. It is apparently CLOSED SOURCE.
+ 
 * https://www.tindie.com/products/33549/ $10
 * https://www.elecrow.com/mx-master-usb-c-conversion-kit.html $15
 
@@ -21,3 +21,5 @@ Video:
 You could also try adding a bigger battery. https://www.reddit.com/r/electronics/comments/bzxi4o/i_added_a_usbc_connector_and_a_bigger_battery_to/
 
 _google "603443 battery" and you should find tons like it_
+
+Another way: https://youtu.be/OCmTeMQsZTc (just scrape MicroUSB traces off)
