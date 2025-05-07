@@ -27,7 +27,7 @@ _google "603443 battery" and you should find tons like it_
 
 ### Solderking
 
-There's a DIY way by Solderking @ youtube, just scrape MicroUSB traces off.
+There's a DIY way by Solderking @ youtube, just scrape MicroUSB traces off and solder 6-pin USB with wires.
 
 * Video: https://youtu.be/OCmTeMQsZTc
 
