@@ -1,3 +1,5 @@
+### Apolonia
+
 There is an USB-C conversion kit for Logitech MX master 1 or 2. It is apparently CLOSED SOURCE.
  
 * https://www.tindie.com/products/33549/ $10
@@ -22,4 +24,10 @@ You could also try adding a bigger battery. https://www.reddit.com/r/electronics
 
 _google "603443 battery" and you should find tons like it_
 
-Another way: https://youtu.be/OCmTeMQsZTc (just scrape MicroUSB traces off)
+### Solderking
+
+There's a DIY way by Solderking @ youtube, just scrape MicroUSB traces off.
+
+* Video: https://youtu.be/OCmTeMQsZTc
+
+Possibly you don't really have to scrape off the traces just use kapton tape to cover them before soldering.
