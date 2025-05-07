@@ -85,3 +85,49 @@ Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu contro
 ## Pictures
 
 ![tabasco](https://user-images.githubusercontent.com/852547/168483672-65539000-ff63-4625-a96a-23138ddd66b6.jpg)
+
+## Archive
+These boards are obsolete, very hard to solder and overall just awful, so do not order.
+
+I use multiple drills to make oblong holes because PCBS.io doesn't support plated slots.
+
+### YDKB-C
+
+Target board: [YDKB Controller (HHKB BLE MOD upgrade module)](https://kbdfans.com/products/hhkb-ble-mod-upgrade-module) by [yangdigi](https://github.com/yangdigi). Current version: 1.0.
+
+#### Bill of materials
+
+USB-C riser board uses the same components as in [nRFMicro](https://github.com/joric/nrfmicro):
+
+* USB-C connector is MC-372 16-pin ([$0.19 for 1 pcs](https://www.aliexpress.com/item//32840308311.html))
+* MicroUSB connector (optional) is 5P 4Legs ([$0.46 for 10 pcs](https://www.aliexpress.com/item//32868434389.html))
+* Resistors are 5.1K in 0603 packages, need 2 pcs ([$0.61 for 100 pcs](https://www.aliexpress.com/item//32847135098.html))
+
+MiniUSB footprint is a modified `USB_Mini_B_Female_548190519.kicad_mod` from digikey.
+
+#### PCB manufacturers
+
+##### OSHPark
+
+OSHPark charges just $0.85 for 3 boards with a purple mask, including international shipping (untrackable, takes about a month).
+
+##### PCBS.io
+
+PCBS.io charges $0.70 for 4 boards (actually 6 boards) with black mask, including international shipping (9-20 days fabrication, 12-60 days shipping).
+
+##### Shipping log
+
+Manufacturer | Total | Paid | Panelized | Shipped | Received | Days
+---|--:|:-:|:-:|:-:|:-:|:-:
+OSHPark|$0.85|2019-12-12|2019-12-13|2019-12-17| - | -
+PCBS.io|$0.70|2019-12-12|2019-12-22|2019-12-30|2020-01-13|32
+
+![](https://i.imgur.com/9vV1NeZ.png)
+
+### Modification
+
+Mind that PCBS.io doesn't support oval plated slots and edge cuts. To export for PCBS.io:
+
+* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
+* enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
+* (drill file) enable "PTH and NPTH in a single file"
