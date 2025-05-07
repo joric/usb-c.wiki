@@ -31,4 +31,7 @@ There's a DIY way by Solderking @ youtube, just scrape MicroUSB traces off and s
 
 * Video: https://youtu.be/OCmTeMQsZTc
 
+![Screenshot 2025-05-07 172159](https://github.com/user-attachments/assets/f4663a1c-1313-4ebf-8165-353a34a1c24d)
+
+
 Possibly you don't really have to scrape off the traces just use kapton tape to cover them before soldering.
