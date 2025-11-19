@@ -1,3 +1,5 @@
+Also see https://github.com/joric/nrfmicro/wiki/Alternatives#hhkb-pro-2-ydkb-adapter
+
 You can download YDKB original gerber from the releases section, or order directly from OSHpark:
 
 * https://oshpark.com/projects/W2ZRWI3r (OSHPark, $1.30 for 3 pcs including shipping)
