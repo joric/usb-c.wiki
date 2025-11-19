@@ -1,4 +1,4 @@
-Also see https://github.com/joric/nrfmicro/wiki/Alternatives#hhkb-pro-2-ydkb-adapter
+Also see https://github.com/joric/nrfmicro/wiki/Alternatives#hhkb-pro-2-ydkb-controller
 
 You can download YDKB original gerber from the releases section, or order directly from OSHpark:
 
