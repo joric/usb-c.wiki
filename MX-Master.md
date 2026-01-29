@@ -36,7 +36,7 @@ Possibly you don't really have to scrape off the traces just use kapton tape to 
 
 ### Batteries
 
-Sadly you can't replace stock battery with Nokia BL-5C it's too long (at least with a stock battery holder), it also didn't want to charge and appeared dead. You can replace it with a 3-wire 583525 battery. Or you can put a 2000 mAh 103450 battery there if you remove the holder. 3-rd wire (usually thermistor) can be emulated via 10k resistor to ground (~25C).
+Sadly I haven't managed to replace stock battery with Nokia BL-5C it's too long (at least with a stock battery holder), it also didn't want to charge and appeared dead. You can replace it with a 3-wire 583525 battery. Or you can put a 2000 mAh 103450 battery there if you remove the holder. 3-rd wire (usually thermistor) can be emulated via 10k resistor to ground (~25C).
 
 Nokia BL-5C | 582535 (3-wire) | 103450 (2-wire + 10k)
 ---|---|---
