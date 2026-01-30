@@ -42,4 +42,4 @@ Sadly I haven't managed to replace stock battery with Nokia BL-5C it's too long 
 ---|---|---
 ![mx-master-600mah](https://github.com/user-attachments/assets/f8000d12-581f-4198-b3b5-ca656d029d57)|![mx-master-bl-06](https://github.com/user-attachments/assets/0a340330-57b4-4142-ab9a-a220cc097699)|![mx-master-2000mah](https://github.com/user-attachments/assets/180d2aee-48d0-4d4f-a8fa-43363a89a190)
 
-
+* https://www.reddit.com/r/logitech/comments/1psu169/mx_master_3_battery_replacement_diy_guide/
