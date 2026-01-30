@@ -38,7 +38,8 @@ Possibly you don't really have to scrape off the traces just use kapton tape to 
 
 Sadly I haven't managed to replace stock battery with Nokia BL-5C it's too long (at least with a stock battery holder), it also didn't want to charge and appeared dead. You can replace it with a 3-wire 583525 battery. Or you can put a 2000 mAh 103450 battery there if you remove the holder. 3-rd wire (usually thermistor) can be emulated via 10k resistor to ground (~25C).
 
-Nokia BL-5C | 582535 (3-wire) | 103450 (2-wire + 10k)
+582535 (3-wire) | Nokia BL-5C | 103450 (2-wire + 10k)
 ---|---|---
-![mx-master-bl-06](https://github.com/user-attachments/assets/0a340330-57b4-4142-ab9a-a220cc097699)|![mx-master-600mah](https://github.com/user-attachments/assets/98cb3961-e20e-430c-b96f-07800006e807)|![mx-master-2000mah](https://github.com/user-attachments/assets/180d2aee-48d0-4d4f-a8fa-43363a89a190)
+![mx-master-600mah](https://github.com/user-attachments/assets/f8000d12-581f-4198-b3b5-ca656d029d57)|![mx-master-bl-06](https://github.com/user-attachments/assets/0a340330-57b4-4142-ab9a-a220cc097699)|![mx-master-2000mah](https://github.com/user-attachments/assets/180d2aee-48d0-4d4f-a8fa-43363a89a190)
+
 
