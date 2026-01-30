@@ -1,3 +1,5 @@
+## USB-C
+
 ### Aliexpress
 
 <img width="307" height="197" alt="image" src="https://github.com/user-attachments/assets/14b3ac7b-fd20-46a7-a48a-9d437c945ca9" />
@@ -43,7 +45,7 @@ There's a DIY way by Solderking @ youtube, just scrape MicroUSB traces off and s
 
 Possibly you don't really have to scrape off the traces just use kapton tape to cover them before soldering.
 
-### Batteries
+## Batteries
 
 Sadly I haven't managed to replace stock battery with Nokia BL-5C it's too long (at least with a stock battery holder), it also didn't want to charge and appeared dead. You can replace it with a 3-wire 583525 battery. Or you can put a 2000 mAh 103450 battery there if you remove the holder. 3-rd wire (usually thermistor) can be emulated via 10k resistor to ground (t~=25C).
 
