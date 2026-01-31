@@ -14,7 +14,7 @@ Sadly I haven't managed to replace stock battery with Nokia BL-5C it's too long 
 
 <img width="307" height="197" alt="image" src="https://github.com/user-attachments/assets/14b3ac7b-fd20-46a7-a48a-9d437c945ca9" />
 
-There are plenty, and you can buy just 2 pcs for a test, they work great. Reversed (V at left) too rare to bother.
+There are plenty, and you can buy just 2 pcs for a test, they work great. Reversed (V at left) are too rare to bother.
 
 * https://aliexpress.com/item/1005010560300623.html (2 pcs)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
