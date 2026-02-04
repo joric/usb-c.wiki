@@ -1,6 +1,6 @@
 ## Batteries
 
-Sadly I haven't managed to replace stock battery with Nokia BL-5C it's too long (at least with a stock battery holder), it also didn't want to charge and appeared dead. You can replace it with a 3-wire 583525 battery. Or you can put a 2000 mAh 103450 battery there without a holder (170g total). 3-rd wire (ID/thermistor) can be emulated via 10k resistor to ground (t~25C).
+Sadly I haven't managed to replace stock battery with Nokia BL-5C it's too long (at least with a stock battery holder), it also didn't want to charge and appeared dead. You can replace it with a 3-wire 583525 battery. Or you can put a 2000 mAh 103450 battery there without a holder (170g total). 3-rd wire (ID/NTC) can be emulated via 10k resistor to ground (t~25C).
 
 600 mAh 582535 (3-wire) | Nokia BL-5C (does not close) | 103450 (2-wire + 10k to GND)
 ---|---|---
