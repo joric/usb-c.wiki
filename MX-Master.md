@@ -8,7 +8,7 @@ Sadly I haven't managed to replace stock battery with Nokia BL-5C it's too long 
 
 * https://www.reddit.com/r/logitech/comments/1psu169/mx_master_3_battery_replacement_diy_guide/
 
-Note that MX Master 1 and MX Master 2 have different battery connectors, MX Master 1 uses a side-rail connector (possibly DF59):
+Note that MX Master 1 and MX Master 2 have different connectors, MX Master 1 uses a side-rail connector (possibly DF59):
 
 MX Master 1 (Hirose DF59 1.25mm) | MX Master 2 (JST ZH 1.5 mm)
 ---|---
