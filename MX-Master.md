@@ -51,7 +51,7 @@ You could also try adding a bigger battery. https://www.reddit.com/r/electronics
 
 _google "603443 battery" and you should find tons like it_
 
-### Solderking
+### 6-pin USB-C
 
 There's a DIY way by Solderking @ youtube, just scrape MicroUSB traces off and solder 6-pin USB with wires.
 
