@@ -1,10 +1,10 @@
 ## Batteries
 
-You can replace a stock battery with a 3-wire 583525 battery. You can event put a large 2-pin 2000 mAh 103450 (10 mm tall) battery there if you remove the battery holder (mouse weight would be about 170g total). 3-rd wire (ID/NTC) can be emulated with 10k resistor to ground (t~25C). Nokia BL-5C batteries also don't fit with a stock battery holder, they are a bit too long.
+You can replace a stock battery with a 3-wire 583525 battery. You can event put a large 2-pin 2000 mAh 103450 (10 mm tall) battery there if you remove the battery holder (mouse weight would be about 170g total). 3-rd wire (ID/NTC) can be emulated with 10k resistor to ground (t~25C). Nokia BL-5C batteries don't fit with a stock battery holder, they are a bit too long.
 
-600 mAh 582535 (3-wire) | Nokia BL-5C (does not close) | 103450 (2-wire + 10k to GND)
+600 mAh 582535 (3-wire) | 103450 (2-wire + 10k to GND) | Nokia BL-5C (does not close)
 ---|---|---
-![mx-master-600mah](https://github.com/user-attachments/assets/f8000d12-581f-4198-b3b5-ca656d029d57)|![mx-master-bl-06](https://github.com/user-attachments/assets/0a340330-57b4-4142-ab9a-a220cc097699)|![mx-master-2000mah](https://github.com/user-attachments/assets/180d2aee-48d0-4d4f-a8fa-43363a89a190)
+![mx-master-600mah](https://github.com/user-attachments/assets/f8000d12-581f-4198-b3b5-ca656d029d57)|![mx-master-2000mah](https://github.com/user-attachments/assets/180d2aee-48d0-4d4f-a8fa-43363a89a190)|![mx-master-bl-06](https://github.com/user-attachments/assets/0a340330-57b4-4142-ab9a-a220cc097699)
 
 * https://www.reddit.com/r/logitech/comments/1psu169/mx_master_3_battery_replacement_diy_guide/
 
