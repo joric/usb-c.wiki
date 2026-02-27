@@ -33,6 +33,8 @@ MC007 does not have this data issue, so look for MC007.
 
 * https://aliexpress.com/wholesale?SearchText=MC007
 
+Note that MC002, MC004 and MC007 all have ID pin connected to GND so try disconnecting ID if something goes wrong.
+
 ![mc007](https://github.com/user-attachments/assets/cb6d95be-fdb3-45a0-88e3-5b97213a98b6)
 
 
