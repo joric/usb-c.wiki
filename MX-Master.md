@@ -33,6 +33,9 @@ MC007 does not have this data issue, so look for MC007.
 
 * https://aliexpress.com/wholesale?SearchText=MC007
 
+![mc007](https://github.com/user-attachments/assets/cb6d95be-fdb3-45a0-88e3-5b97213a98b6)
+
+
 ### Apolonia
 
 USB-C conversion kit for Logitech MX master 1/2. Closed source, designed by https://www.apolonia.co.uk
