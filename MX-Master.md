@@ -29,6 +29,8 @@ Beware it looks like D+/D- was done wrong so it only works in one position, see 
 
 * https://www.ozon.ru/product/10-sht-adapternaya-plata-m85k-microusb-na-type-c-dlya-samostoyatelnogo-remonta-i-3423136761/
 
+MC007 does not have this data issue, so look for MC007.
+
 ### Apolonia
 
 USB-C conversion kit for Logitech MX master 1/2. Closed source, designed by https://www.apolonia.co.uk
