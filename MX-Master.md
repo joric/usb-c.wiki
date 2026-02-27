@@ -31,6 +31,8 @@ Beware it looks like D+/D- was done wrong so it only works in one position, see 
 
 MC007 does not have this data issue, so look for MC007.
 
+* https://aliexpress.com/wholesale?SearchText=MC007
+
 ### Apolonia
 
 USB-C conversion kit for Logitech MX master 1/2. Closed source, designed by https://www.apolonia.co.uk
