@@ -32,6 +32,16 @@ Kailh Silent (tactile) | Huano Silent (linear)
 
 https://m.media-amazon.com/images/I/610pFpXZreL.jpg
 
+Middle button apparently can be made from Kailh silent low-profile mouse switch (4.3 mm). The post is about MX Vertical but the switch looks the same.
+
+![middle button](https://github.com/user-attachments/assets/93bbb57e-6093-42b5-bd25-2d05094c7b66)
+
+
+* https://www.reddit.com/r/logitech/comments/1lfsov0/why_on_earth_doesnt_the_mx_vertical_have_silent/o3qnrjl/
+* https://www.reddit.com/r/MouseReview/comments/18s8526/mx_vertical_with_silent_clicks/o3qotct/
+
+I just did the silent switches mod last night, and loving it. I used the Kailh silent switches (red dot, 7.3mm height) to replace left and right click, and a shorter 4.3mm to replace the middle button under the scroll wheel. The new switch is still 0.8mm taller than the original so I had to sand down the part of plastic that hits the switch. That's super easy as there is plenty of material to sand and you can even try sanding a bit more or less to customize the travel.
+
 ## Ribbon Cables
 
 The main MX Master ribbon cable is prone to tearing and delamination. You can buy a replacement on AliExpress, or simply cut the damaged end and remove the top insulation layer with a hot soldering iron - no knife needed. It’s quick and easy. See: https://youtu.be/YpEF-2W0WMU
