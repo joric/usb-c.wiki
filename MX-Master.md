@@ -16,7 +16,11 @@ MX Master 1 (Hirose DF59 1.25mm) | MX Master 2 (JST ZH 1.5 mm)
 
 ## Buttons
 
-I use Kailh Silent (tactile) but their quality has deteriorated in recent batches (maybe I got fake ones). Huano Silent (brown ones, with yellow or white stem) are even worse, they are intentionally linear, the only difference is that yellow stems are rated 20-30m "clicks", and white ones are 10-20m.
+I use Kailh Silent Red (tactile) but their quality has deteriorated in recent batches (maybe I got fake ones). Red ones have 10m lifespan and 0.74N actuation, yellow ones have 20m lifespan and 0.55N actuation
+
+* https://www.reddit.com/r/MouseReview/comments/1giwe6g/regarding_kailh_silent_dot_reds_and_yellows/
+
+Huano Silent (brown ones, with yellow or white stem) are even worse, they are intentionally linear, the only difference is that yellow stems are rated 20-30m "clicks", and white ones are 10-20m.
 
 * https://www.reddit.com/r/MouseReview/comments/1k4f78j/whats_the_difference_between_yellow_and_white/
 
@@ -24,7 +28,10 @@ _Lifespan is different and nothing else. Yellow: 20M clicks. White: 10M clicks._
 
 Kailh Silent (tactile) | Huano Silent (linear)
 ---|---
-![kailh_silent](https://github.com/user-attachments/assets/3510e86f-41a7-4b99-afd7-5db388c29edf)|![huano_silent](https://github.com/user-attachments/assets/1a6abea6-970d-4369-873b-0ed46f2348cb)
+![kailh_silent_yellow](https://github.com/user-attachments/assets/c5db88ad-192d-403b-8273-188d4ec69432)|![huano_silent](https://github.com/user-attachments/assets/1a6abea6-970d-4369-873b-0ed46f2348cb)
+
+
+https://m.media-amazon.com/images/I/610pFpXZreL.jpg
 
 ## USB-C
 
