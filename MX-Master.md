@@ -24,11 +24,11 @@ I use Kailh Silent Red (tactile) but their quality has deteriorated in recent ba
 Huano Silent (brown ones, with yellow or white stem) are both linear (may feel tactile but travel is 2x longer than on Kailh), the only difference is durability. _Lifespan is different and nothing else. Yellow: 20M clicks. White: 10M clicks._
 
 * https://www.reddit.com/r/MouseReview/comments/1k4f78j/whats_the_difference_between_yellow_and_white/
+* https://www.bilibili.com/read/cv26572311/
 
 Kailh Silent (tactile) | Huano Silent (linear)
 ---|---
 ![kailh_silent_yellow](https://github.com/user-attachments/assets/c5db88ad-192d-403b-8273-188d4ec69432)|![huano_silent](https://github.com/user-attachments/assets/1a6abea6-970d-4369-873b-0ed46f2348cb)
-
 
 https://m.media-amazon.com/images/I/610pFpXZreL.jpg
 
