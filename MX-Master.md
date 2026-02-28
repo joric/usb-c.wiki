@@ -20,6 +20,8 @@ I use Kailh Silent but they are worse every year, tactility is almost non-existe
 
 * https://www.reddit.com/r/MouseReview/comments/1k4f78j/whats_the_difference_between_yellow_and_white/
 
+_Lifespan is different and nothing else. Yellow: 20M clicks. White: 10M clicks._
+
 Kailh Silent (tactile) | Huano Silent (linear)
 ---|---
 ![kailh_silent](https://github.com/user-attachments/assets/3510e86f-41a7-4b99-afd7-5db388c29edf)|![huano_silent](https://github.com/user-attachments/assets/1a6abea6-970d-4369-873b-0ed46f2348cb)
