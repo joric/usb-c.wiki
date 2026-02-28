@@ -50,11 +50,7 @@ There are plenty, and you can buy just 2 pcs for a test, they work great. Revers
 * https://aliexpress.com/item/1005010560300623.html (2 pcs)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
 
-Beware it looks like D+/D- was done wrong so it only works in one position, see comments here:
-
-* https://www.ozon.ru/product/10-sht-adapternaya-plata-m85k-microusb-na-type-c-dlya-samostoyatelnogo-remonta-i-3423136761/
-
-MC007 does not have this data issue, so look for MC007.
+Beware it looks like D+/D- was done wrong so it only works in one position, see comments on [ozon](https://www.ozon.ru/product/10-sht-adapternaya-plata-m85k-microusb-na-type-c-dlya-samostoyatelnogo-remonta-i-3423136761/). MC007 does not have this data issue, so look for MC007.
 
 * https://aliexpress.com/wholesale?SearchText=MC007
 
