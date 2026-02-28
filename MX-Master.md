@@ -35,7 +35,7 @@ Middle button apparently can be made from Kailh silent low-profile mouse switch 
 * https://www.reddit.com/r/logitech/comments/1lfsov0/why_on_earth_doesnt_the_mx_vertical_have_silent/o3qnrjl/
 * https://www.reddit.com/r/MouseReview/comments/18s8526/mx_vertical_with_silent_clicks/o3qotct/
 
-I just did the silent switches mod last night, and loving it. I used the Kailh silent switches (red dot, 7.3mm height) to replace left and right click, and a shorter 4.3mm to replace the middle button under the scroll wheel. The new switch is still 0.8mm taller than the original so I had to sand down the part of plastic that hits the switch. That's super easy as there is plenty of material to sand and you can even try sanding a bit more or less to customize the travel.
+_I just did the silent switches mod last night, and loving it. I used the Kailh silent switches (red dot, 7.3mm height) to replace left and right click, and a shorter 4.3mm to replace the middle button under the scroll wheel. The new switch is still 0.8mm taller than the original so I had to sand down the part of plastic that hits the switch. That's super easy as there is plenty of material to sand and you can even try sanding a bit more or less to customize the travel._
 
 ## Ribbon Cables
 
