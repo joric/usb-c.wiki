@@ -14,6 +14,10 @@ MX Master 1 (Hirose DF59 1.25mm) | MX Master 2 (JST ZH 1.5 mm)
 ---|---
 ![mx-master-1](https://github.com/user-attachments/assets/141bfe9d-9fa4-4d1f-9f56-4140f4abbf33)|![mx-master-2](https://github.com/user-attachments/assets/7174e32f-8bea-4662-a536-2bdb9c08341d)
 
+## Buttons
+
+I use Kailh Silent but they are worse every year, tactility is almost non-existent. Huano Silent (brown ones, with yellow or white stem) are even worse, they are intentionally linear, the only difference is that yellow stems are rated 20-30m "clicks", and white ones are 10-20m.
+
 ## USB-C
 
 ### Aliexpress
