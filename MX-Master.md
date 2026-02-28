@@ -30,7 +30,7 @@ Kailh Silent (tactile) | Huano Silent (linear) | Kailh (4.3 mm sanded to 3.5 mm)
 ---|---|--
 ![kailh_silent_yellow](https://github.com/user-attachments/assets/c5db88ad-192d-403b-8273-188d4ec69432)|![huano_silent](https://github.com/user-attachments/assets/1a6abea6-970d-4369-873b-0ed46f2348cb)|![middle button](https://github.com/user-attachments/assets/93bbb57e-6093-42b5-bd25-2d05094c7b66)
 
-Middle button apparently can be made from Kailh silent low-profile mouse switch (4.3 mm if you sand 0.8 mm from it). The post is about MX Vertical but the switch looks the same.
+Middle button apparently can be made from Kailh silent low-profile mouse switch (4.3 mm needs sanding down to 3.5 mm). The post is about MX Vertical but the switch looks the same.
 
 * https://www.reddit.com/r/logitech/comments/1lfsov0/why_on_earth_doesnt_the_mx_vertical_have_silent/o3qnrjl/
 * https://www.reddit.com/r/MouseReview/comments/18s8526/mx_vertical_with_silent_clicks/o3qotct/
