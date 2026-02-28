@@ -34,7 +34,7 @@ https://m.media-amazon.com/images/I/610pFpXZreL.jpg
 
 ## Ribbon Cables
 
-The main MX Master ribbon cable is prone to tearing and delamination. You can buy a new one on aliexpress or you can just cut a part off and strip the insulation layer with hot iron, it's very easy, see https://www.youtube.com/shorts/YpEF-2W0WMU
+The main MX Master ribbon cable is prone to tearing and delamination. You can buy a new one on aliexpress or you can just cut it and strip the insulation with a hot iron, it's very easy, see https://www.youtube.com/shorts/YpEF-2W0WMU
 
 ## USB-C
 
