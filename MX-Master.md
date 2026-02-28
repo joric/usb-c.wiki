@@ -26,7 +26,7 @@ Huano Silent (brown ones, with yellow or white stem) are both linear (may feel t
 * https://www.reddit.com/r/MouseReview/comments/1k4f78j/whats_the_difference_between_yellow_and_white/
 * https://www.bilibili.com/read/cv26572311/
 
-Kailh Silent (tactile) | Huano Silent (linear) | Kailh (4.3 mm sanded to 3.5 mm)
+Kailh Silent (tactile) | Huano Silent (linear) | Kailh LP (4.3 sanded to 3.5 mm)
 ---|---|--
 ![kailh_silent_yellow](https://github.com/user-attachments/assets/c5db88ad-192d-403b-8273-188d4ec69432)|![huano_silent](https://github.com/user-attachments/assets/1a6abea6-970d-4369-873b-0ed46f2348cb)|![middle button](https://github.com/user-attachments/assets/93bbb57e-6093-42b5-bd25-2d05094c7b66)
 
