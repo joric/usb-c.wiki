@@ -36,6 +36,9 @@ https://m.media-amazon.com/images/I/610pFpXZreL.jpg
 
 The main MX Master ribbon cable is prone to tearing and delamination. You can buy a replacement on AliExpress, or simply cut the damaged end and remove the top insulation layer with a hot soldering iron - no knife needed. It’s quick and easy. See: https://youtu.be/YpEF-2W0WMU
 
+![ribbon](https://github.com/user-attachments/assets/97101e0f-5460-492b-a987-511ad1395fac)
+
+
 ## USB-C
 
 ### Aliexpress
