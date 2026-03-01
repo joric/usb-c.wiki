@@ -14,7 +14,7 @@ MX Master 1 (Hirose DF59 1.25mm) | MX Master 2 (JST ZH 1.5 mm)
 ---|---
 ![mx-master-1](https://github.com/user-attachments/assets/141bfe9d-9fa4-4d1f-9f56-4140f4abbf33)|![mx-master-2](https://github.com/user-attachments/assets/7174e32f-8bea-4662-a536-2bdb9c08341d)
 
-## Buttons
+## Switches
 
 I use Kailh Silent Red (tactile) but their quality has deteriorated in recent batches (maybe I got fake ones). Red ones have 10m lifespan and 0.74N actuation, yellow ones have 20m lifespan and 0.55N actuation (too weak for a mouse).
 
