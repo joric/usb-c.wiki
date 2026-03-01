@@ -16,7 +16,7 @@ MX Master 1 (Hirose DF59 1.25mm) | MX Master 2 (JST ZH 1.5 mm)
 
 ## Buttons
 
-I use Kailh Silent Red (tactile) but their quality has deteriorated in recent batches (maybe I got fake ones). Red ones have 10m lifespan and 0.74N actuation, yellow ones have 20m lifespan and 0.55N actuation
+I use Kailh Silent Red (tactile) but their quality has deteriorated in recent batches (maybe I got fake ones). Red ones have 10m lifespan and 0.74N actuation, yellow ones have 20m lifespan and 0.55N actuation (too weak for a mouse).
 
 * https://www.reddit.com/r/MouseReview/comments/1giwe6g/regarding_kailh_silent_dot_reds_and_yellows/
 * https://www.kailhswitch.com/micro-switches/mouse-micro-switches/quiet-mute-micro-switches.html (datasheet)
