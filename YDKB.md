@@ -85,7 +85,8 @@ Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu contro
 
 Uses ZMK. See Kanru controller here: https://github.com/joric/nrfmicro/wiki/Adapters#hhkb-pro-2-kanru-controller
 
-![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+![hhkb-board](https://github.com/user-attachments/assets/cc18a6ee-d646-4340-bb1e-b9af0fa66e8e)
+
 
 ## Pictures
 
