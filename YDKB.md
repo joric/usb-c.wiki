@@ -81,6 +81,12 @@ Hasu makes his own USB-C riser boards now. Mind that battery life on Hasu contro
 * [USB type C connector board for TMK Alt HHKB board](https://github.com/manisteinn/usb-type-c-hhkb) (GitHub)
 * [Hasu controller with MicroUSB in place of MiniUSB](https://imgur.com/a/aZIS1) (Imgur)
 
+## Kanru
+
+Uses ZMK. See Kanru controller here: https://github.com/joric/nrfmicro/wiki/Adapters#hhkb-pro-2-kanru-controller
+
+![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+
 ## Pictures
 
 ![tabasco](https://user-images.githubusercontent.com/852547/168483672-65539000-ff63-4625-a96a-23138ddd66b6.jpg)
