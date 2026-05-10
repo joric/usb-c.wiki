@@ -14,7 +14,7 @@ There are MC00x and FMC00x. Closed source, can be soldered in place of MicroUSB.
 
 F means reversed and they are very rarely used, but check your devices beforehand. You can buy just 2 pcs for a test.
 
-* https://aliexpress.com/item/1005010560300623.html (2 pcs)
+* https://aliexpress.ru/item/1005010560300623.html?sku_id=12000052813878429 (2 pcs)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
 * https://ozon.ru/t/R9TuDAF
 
