@@ -43,27 +43,6 @@ The main MX Master ribbon cable is prone to tearing and delamination. You can bu
 
 ![ribbon](https://github.com/user-attachments/assets/97101e0f-5460-492b-a987-511ad1395fac)
 
-
-## USB-C
-
-### Aliexpress
-
-<img width="307" height="197" alt="image" src="https://github.com/user-attachments/assets/14b3ac7b-fd20-46a7-a48a-9d437c945ca9" />
-
-There are plenty, and you can buy just 2 pcs for a test, they work great. Reversed (V at left) are too rare to bother.
-
-* https://aliexpress.com/item/1005010560300623.html (2 pcs)
-* https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
-
-Looks like FMC002/MC002 adapters have an issue with D+/D-, it only works in one position, see comments on [ozon](https://www.ozon.ru/product/10-sht-adapternaya-plata-m85k-microusb-na-type-c-dlya-samostoyatelnogo-remonta-i-3423136761/). MC004 and MC007 do not have this issue.
-
-Note that MC002, MC004 and MC007 all have ID pin connected to GND so try disconnecting ID if something goes wrong.
-
-MC002 | MC004 | MC007 | MicroUSB
----|---|---|---
-![mc002](https://github.com/user-attachments/assets/d1fc3939-e4cc-4190-8bf7-166964fa342a)|![mc004](https://github.com/user-attachments/assets/012ed566-569b-467f-852b-8ab27e4c255c)|![mc007](https://github.com/user-attachments/assets/cb6d95be-fdb3-45a0-88e3-5b97213a98b6)|![micro](https://github.com/user-attachments/assets/b52c1bb2-acc1-4219-ba95-17eb2520e72b)
-
-
 ### Apolonia
 
 USB-C conversion kit for Logitech MX master 1/2. Closed source, designed by https://www.apolonia.co.uk
