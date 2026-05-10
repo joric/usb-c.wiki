@@ -22,7 +22,7 @@ The latest MC007 adapter is universal, so it can replace both MC002 and FMC002, 
 
 MC002/MC002 adapters have an issue with data, D+/D- only work in one position, see comments on Ozon. MC004 and MC007 do not have this issue.
 
-Note that MC002, MC004 and MC007 short MicroUSB ID pin to GND so try disconnecting ID if something goes wrong.
+Note that MC002, MC004 and MC007 short MicroUSB ID pin to GND so just unsolder the ID pad if something goes wrong.
 
 MC002 | MC004 | MC007 | MicroUSB
 ---|---|---|---
