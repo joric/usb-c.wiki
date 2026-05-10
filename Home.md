@@ -12,10 +12,11 @@ There are MC00x and FMC00x. Closed source, can be soldered in place of MicroUSB.
 
 ![](https://github.com/user-attachments/assets/4fdeaad0-04e0-4a88-b6b9-f005461e441a)
 
-F means reversed and they are very rarely used, but check your devices beforehand. You can buy just 2 pcs for a test.
-The latest MC007 adapter is universal (reversible) so it can replace both MC002 and FMC002, depending on the soldering side.
+F means reversed (V at left) and they are very rarely used, but check your devices beforehand. 
 
-* https://aliexpress.com/item/1005010560300623.html?sku_id=12000052813878429 (2 pcs)
+The latest MC007 adapter is universal, so it can replace both MC002 and FMC002, depending on the soldering side.
+
+* https://aliexpress.com/item/1005010560300623.html (here you can buy just 2 pcs for a test)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
 * https://ozon.ru/t/R9TuDAF
 
