@@ -1,6 +1,6 @@
 Welcome to the usb-c wiki!
 
-This wiki is about USB-C adapters, and compatible devices. There are some in the [repository](https://github.com/joric/usb-c).
+This wiki is about USB-C adapters, and compatible devices. There are some adapters in the [repository](https://github.com/joric/usb-c).
 
 * Notable articles: [[YDKB]], [[MX Master]].
 
