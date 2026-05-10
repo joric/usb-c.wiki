@@ -1,6 +1,6 @@
 Welcome to the usb-c wiki!
 
-This wiki is about USB-C adapters, and compatible devices. There are some adapters collected in the [repository](https://github.com/joric/usb-c).
+This wiki is about USB-C adapters, and compatible devices. There is yang (YDKB) adapter in the [repository](https://github.com/joric/usb-c).
 
 * Notable articles: [[YDKB]], [[MX Master]].
 
