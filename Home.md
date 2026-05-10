@@ -10,10 +10,9 @@ There are plenty, and you can buy just 2 pcs for a test, they work great. Revers
 
 * https://aliexpress.com/item/1005010560300623.html (2 pcs)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
-* https://www.ozon.ru/product/10-sht-adapternaya-plata-m85k-microusb-na-type-c-dlya-samostoyatelnogo-remonta-i-3423136761/
+* https://ozon.ru/t/R9TuDAF
 
 Looks like FMC002/MC002 adapters have an issue with D+/D-, it only works in one position, see comments on Ozon. MC004 and MC007 do not have this issue.
-
 Note that MC002, MC004 and MC007 all have ID pin connected to GND so try disconnecting ID if something goes wrong.
 
 MC002 | MC004 | MC007 | MicroUSB
