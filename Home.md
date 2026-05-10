@@ -22,11 +22,13 @@ The latest MC007 adapter is universal, so it can replace both MC002 and FMC002, 
 
 MC002/MC002 adapters have an issue with data, D+/D- only work in one position, see comments on Ozon. MC004 and MC007 do not have this issue.
 
-Note that MC002, MC004 and MC007 all have ID pin connected to GND so try disconnecting ID if something goes wrong. I'd recommend buying MC004 but MC002 are much cheaper.
+Note that MC002, MC004 and MC007 all have ID pin connected to GND so try disconnecting ID if something goes wrong.
 
 MC002 | MC004 | MC007 | MicroUSB
 ---|---|---|---
 ![mc002](https://github.com/user-attachments/assets/d1fc3939-e4cc-4190-8bf7-166964fa342a)|![mc004](https://github.com/user-attachments/assets/012ed566-569b-467f-852b-8ab27e4c255c)|![mc007](https://github.com/user-attachments/assets/cb6d95be-fdb3-45a0-88e3-5b97213a98b6)|![micro](https://github.com/user-attachments/assets/b52c1bb2-acc1-4219-ba95-17eb2520e72b)
+
+I'd recommend buying MC004 but MC002 (with the data issue) are much cheaper.
 
 ## Pinout
 
