@@ -1,6 +1,6 @@
 Welcome to the usb-c wiki!
 
-This wiki is about DIY MicroUSB to USB-C adapters, and compatible devices.
+This wiki is about DIY MicroUSB to USB-C adapters, and compatible devices. The repository has some open source schematics.
 
 * Notable articles: [[YDKB]], [[MX Master]].
 
