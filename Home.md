@@ -17,7 +17,7 @@ Closed source, can be soldered in place of MicroUSB. You can buy just 2 pcs for 
 * https://ozon.ru/t/R9TuDAF
 
 Looks like FMC002/MC002 adapters have an issue with D+/D-, it only works in one position, see comments on Ozon. MC004 and MC007 do not have this issue.
-Note that MC002, MC004 and MC007 all have ID pin connected to GND so try disconnecting ID if something goes wrong. I'd recommend buying MC004.
+Note that MC002, MC004 and MC007 all have ID pin connected to GND so try disconnecting ID if something goes wrong. I'd recommend buying MC004 but MC002 are much cheaper.
 
 MC002 | MC004 | MC007 | MicroUSB
 ---|---|---|---
