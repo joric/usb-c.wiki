@@ -2,6 +2,27 @@ Welcome to the usb-c wiki!
 
 Notable articles: [[YDKB]], [[MX Master]].
 
+### USB-C
+
+## USB-C
+
+### Aliexpress
+
+<img width="307" height="197" alt="image" src="https://github.com/user-attachments/assets/14b3ac7b-fd20-46a7-a48a-9d437c945ca9" />
+
+There are plenty, and you can buy just 2 pcs for a test, they work great. Reversed (V at left) are too rare to bother.
+
+* https://aliexpress.com/item/1005010560300623.html (2 pcs)
+* https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
+
+Looks like FMC002/MC002 adapters have an issue with D+/D-, it only works in one position, see comments on [ozon](https://www.ozon.ru/product/10-sht-adapternaya-plata-m85k-microusb-na-type-c-dlya-samostoyatelnogo-remonta-i-3423136761/). MC004 and MC007 do not have this issue.
+
+Note that MC002, MC004 and MC007 all have ID pin connected to GND so try disconnecting ID if something goes wrong.
+
+MC002 | MC004 | MC007 | MicroUSB
+---|---|---|---
+![mc002](https://github.com/user-attachments/assets/d1fc3939-e4cc-4190-8bf7-166964fa342a)|![mc004](https://github.com/user-attachments/assets/012ed566-569b-467f-852b-8ab27e4c255c)|![mc007](https://github.com/user-attachments/assets/cb6d95be-fdb3-45a0-88e3-5b97213a98b6)|![micro](https://github.com/user-attachments/assets/b52c1bb2-acc1-4219-ba95-17eb2520e72b)
+
 ### 16-pin USB-C vs Micro USB 
 
 See https://www.aliexpress.com/item/32840308311.html
