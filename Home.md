@@ -19,7 +19,8 @@ The latest MC007 adapter is universal (reversible) so it can replace both MC002 
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
 * https://ozon.ru/t/R9TuDAF
 
-Looks like FMC002/MC002 adapters have an issue with D+/D-, it only works in one position, see comments on Ozon. MC004 and MC007 do not have this issue.
+MC002/MC002 adapters have an issue with D+/D-, it only works in one position, see comments on Ozon. MC004 and MC007 do not have this issue.
+
 Note that MC002, MC004 and MC007 all have ID pin connected to GND so try disconnecting ID if something goes wrong. I'd recommend buying MC004 but MC002 are much cheaper.
 
 MC002 | MC004 | MC007 | MicroUSB
