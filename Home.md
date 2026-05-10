@@ -8,11 +8,11 @@ This wiki is about USB-C adapters, and compatible devices. There are some adapte
 
 ### MC00X
 
+There are MC002 and FMC002. The latter are reversed (V at left) and very rarely used, but check your devices beforehand.
+
 ![](https://github.com/user-attachments/assets/14b3ac7b-fd20-46a7-a48a-9d437c945ca9)
 
 Closed source, can be soldered in place of MicroUSB. You can buy just 2 pcs for a test.
-
-There are MC002 and FMC002. The latter are reversed (V at left) and very rarely used, but check your devices beforehand.
 
 * https://aliexpress.com/item/1005010560300623.html (2 pcs)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
