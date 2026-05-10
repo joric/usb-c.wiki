@@ -8,11 +8,11 @@ This wiki is about USB-C adapters, and compatible devices. There are some adapte
 
 ### MC00x
 
-There are MC00x and FMC00x. F means reversed (V at left) and very rarely used, but check your devices beforehand.
+There are MC00x and FMC00x. Closed source, can be soldered in place of MicroUSB.
 
-![](https://github.com/user-attachments/assets/b17cb019-2e2c-46e9-ae96-9deac8896a9e)
+![](https://github.com/user-attachments/assets/4fdeaad0-04e0-4a88-b6b9-f005461e441a)
 
-Closed source, can be soldered in place of MicroUSB. You can buy just 2 pcs for a test.
+F means reversed (V at left) and very rarely used, but check your devices beforehand. You can buy just 2 pcs for a test.
 
 * https://aliexpress.com/item/1005010560300623.html (2 pcs)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
