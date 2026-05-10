@@ -1,6 +1,8 @@
 Welcome to the usb-c wiki!
 
-Notable articles: [[YDKB]], [[MX Master]].
+This wiki is about DIY MicroUSB to USB-C adapters, like MC00X.
+
+* Notable articles: [[YDKB]], [[MX Master]].
 
 ## Adapters
 
