@@ -2,7 +2,7 @@ Welcome to the usb-c wiki!
 
 Notable articles: [[YDKB]], [[MX Master]].
 
-### MC002
+### MC00X
 
 ![](https://github.com/user-attachments/assets/14b3ac7b-fd20-46a7-a48a-9d437c945ca9)
 
