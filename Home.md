@@ -12,11 +12,13 @@ Closed source, soldered in place of MicroUSB. F means reversed (V at left), very
 
 ![](https://github.com/user-attachments/assets/4fdeaad0-04e0-4a88-b6b9-f005461e441a)
 
+**Shops**
+
 * https://aliexpress.com/item/1005010560300623.html (here you can buy just 2 pcs for a test)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
 * https://ozon.ru/t/R9TuDAF
 
-Issues:
+**Issues**
 
 * MC002/FMC002 adapters have an issue with data, D+/D- only work in one position. MC004 and MC007 are fine.
 * The latest MC007 adapter is universal, so it can replace both MC002 and FMC002, depending on the soldering side.
