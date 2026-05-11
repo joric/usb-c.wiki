@@ -12,17 +12,15 @@ There are MC00x and FMC00x. Closed source, can be soldered in place of MicroUSB.
 
 ![](https://github.com/user-attachments/assets/4fdeaad0-04e0-4a88-b6b9-f005461e441a)
 
-F means reversed (V at left) and they are very rarely used, but check your devices beforehand. 
-
-The latest MC007 adapter is universal, so it can replace both MC002 and FMC002, depending on the soldering side.
-
 * https://aliexpress.com/item/1005010560300623.html (here you can buy just 2 pcs for a test)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
 * https://ozon.ru/t/R9TuDAF
 
-MC002/MC002 adapters have an issue with data, D+/D- only work in one position, see comments on Ozon. MC004 and MC007 do not have this issue.
+F means reversed (V at left) and they are very rarely used, but check your devices beforehand. 
 
-Note that MC002, MC004 and MC007 short MicroUSB ID pin to GND so just unsolder the ID pad if something goes wrong.
+* MC002/MC002 adapters have an issue with data, D+/D- only work in one position, see comments on Ozon. MC004 and MC007 do not have this issue.
+* The latest MC007 adapter is universal, so it can replace both MC002 and FMC002, depending on the soldering side.
+* Note that MC002, MC004 and MC007 short MicroUSB ID pin to GND so just unsolder the ID pad if something goes wrong.
 
 MC002 | MC004 | MC007 | MicroUSB
 ---|---|---|---
