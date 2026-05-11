@@ -18,7 +18,7 @@ There are MC00x and FMC00x. Closed source, can be soldered in place of MicroUSB.
 
 F means reversed (V at left) and they are very rarely used, but check your devices beforehand. 
 
-* MC002/MC002 adapters have an issue with data, D+/D- only work in one position. MC004 and MC007 are fine.
+* MC002/FMC002 adapters have an issue with data, D+/D- only work in one position. MC004 and MC007 are fine.
 * The latest MC007 adapter is universal, so it can replace both MC002 and FMC002, depending on the soldering side.
 * Note that MC002, MC004 and MC007 short MicroUSB ID pin to GND so just unsolder the ID pad if something goes wrong.
 
