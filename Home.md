@@ -16,7 +16,7 @@ Closed source, soldered in place of MicroUSB. F means reversed (V at left), very
 
 * https://aliexpress.com/item/1005010560300623.html (here you can buy just 2 pcs for a test)
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
-* https://ozon.ru/t/d78wWZz (MC002/FMC002, 5-10 pcs)
+* https://ozon.ru/product/3423136706 (MC002/FMC002, 5-10 pcs)
 
 **Issues**
 
