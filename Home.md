@@ -8,7 +8,7 @@ This wiki is about USB-C adapters, and compatible devices. There is also Yang (Y
 
 ### MC00x
 
-There are MC00x and FMC00x. Closed source, can be soldered in place of MicroUSB.
+Closed source, soldered in place of MicroUSB. F means reversed (V at left), very rare but but check your devices beforehand.
 
 ![](https://github.com/user-attachments/assets/4fdeaad0-04e0-4a88-b6b9-f005461e441a)
 
@@ -16,7 +16,7 @@ There are MC00x and FMC00x. Closed source, can be soldered in place of MicroUSB.
 * https://aliexpress.com/wholesale?SearchText=MicroUSB+TypeC+Adapter+Board (Search)
 * https://ozon.ru/t/R9TuDAF
 
-F means reversed (V at left) and they are very rarely used, but check your devices beforehand. 
+Issues:
 
 * MC002/FMC002 adapters have an issue with data, D+/D- only work in one position. MC004 and MC007 are fine.
 * The latest MC007 adapter is universal, so it can replace both MC002 and FMC002, depending on the soldering side.
