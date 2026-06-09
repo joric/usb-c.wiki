@@ -30,6 +30,12 @@ MC002 | MC004 | MC007 | MicroUSB
 
 I'd recommend buying MC002 (with the data issue), they are usually much cheaper.
 
+### ES-120
+
+Miniware ES-120 screwdriver. Left G right V. So MC002 is fine. Checked with a multimeter.
+
+![](https://github.com/user-attachments/assets/2af2b1a2-4eb3-4cdd-bf4f-9bee7c3d07ce)
+
 ## Pinout
 
 ### 16-pin USB-C vs Micro USB 
