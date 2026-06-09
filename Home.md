@@ -34,7 +34,7 @@ I'd recommend buying MC002 (with the data issue), they are usually much cheaper.
 
 Miniware ES-120 screwdriver. Left G right V. So MC002 is fine. Checked with a multimeter.
 
-Generally all MicroUSB connectors with holes on top are G-V.
+Generally all MicroUSB connectors with holes on top are G-V, they are never cross-wired.
 
 ![](https://github.com/user-attachments/assets/2af2b1a2-4eb3-4cdd-bf4f-9bee7c3d07ce)
 
