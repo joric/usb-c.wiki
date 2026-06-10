@@ -6,6 +6,10 @@ This wiki is about USB-C adapters, and compatible devices. There is also Yang (Y
 
 ## Adapters
 
+### YDKB
+
+Moved to [[YDKB]].
+
 ### MC00x
 
 Closed source, soldered in place of MicroUSB. F means reversed (V at left), very rare but but check your devices beforehand.
@@ -49,10 +53,6 @@ Generally all MicroUSB connectors with holes on top (except Kindle Paperwhite) a
 ### Logitech MX Master
 
 Moved to [[MX Master]].
-
-### HHKB
-
-Moved to [[YDKB]].
 
 ## Pinout
 
