@@ -56,11 +56,13 @@ Generally all MicroUSB connectors with holes on top (except Kindle Paperwhite) a
 
 ## Pinout
 
+<!--
 ### 16-pin USB-C vs Micro USB 
 
 See https://www.aliexpress.com/item/32840308311.html
 
 ![](https://i.imgur.com/o8kOyEo.jpg)
+-->
 
 ### 16-pin USB-C vs Micro USB (macro)
 
