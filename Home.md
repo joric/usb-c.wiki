@@ -30,18 +30,29 @@ MC002 | MC004 | MC007 | MicroUSB
 
 I'd recommend buying MC002 (with the data issue), they are usually much cheaper.
 
-### ES-120
+## Devices
+
+### Miniware ES-120
 
 Miniware ES-120 screwdriver. Left G right V. So MC002 is fine. Checked with a multimeter.
 
 ![](https://github.com/user-attachments/assets/2af2b1a2-4eb3-4cdd-bf4f-9bee7c3d07ce)
 <br>_ES-120 charging port_
 
+### Kindle Paperwhite
+
 Generally all MicroUSB connectors with holes on top (except Kindle Paperwhite) are G-V, they are never cross-wired.
 
 ![](https://github.com/user-attachments/assets/841066ba-7341-4fb2-af3a-9c30b27e4723)
 <br>_Kindle Paperwhite charging port is reversed, needs FMC002, if it's even possible without handwiring (from [Aliexpress](https://aliexpress.com/item/1005006061270115.html))_
 
+### Logitech MX Master
+
+Moved to [[MX Master]].
+
+### HHKB
+
+Moved to [[YDKB]].
 
 ## Pinout
 
