@@ -36,6 +36,10 @@ Moved to [[YDKB]].
 
 ## Devices
 
+### Logitech MX Master
+
+Moved to [[MX Master]].
+
 ### Miniware ES-120
 
 Miniware ES-120 screwdriver. Left G right V. So MC002 is fine. Checked with a multimeter.
@@ -49,10 +53,6 @@ Generally all MicroUSB connectors with holes on top (except Kindle Paperwhite) a
 
 ![](https://github.com/user-attachments/assets/841066ba-7341-4fb2-af3a-9c30b27e4723)
 <br>_Kindle Paperwhite charging port is reversed, needs FMC002, if it's even possible without handwiring (from [Aliexpress](https://aliexpress.com/item/1005006061270115.html))_
-
-### Logitech MX Master
-
-Moved to [[MX Master]].
 
 ## Pinout
 
