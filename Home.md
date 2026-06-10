@@ -6,10 +6,6 @@ This wiki is about USB-C adapters, and compatible devices. There is also Yang (Y
 
 ## Adapters
 
-### YDKB
-
-Moved to [[YDKB]].
-
 ### MC00x
 
 Closed source, soldered in place of MicroUSB. F means reversed (V at left), very rare but but check your devices beforehand.
@@ -35,6 +31,10 @@ MC002 | MC004 | MC007 | MicroUSB
 I'd recommend buying MC002 (with the data issue), they are usually much cheaper.
 
 ## Devices
+
+### YDKB
+
+Moved to [[YDKB]].
 
 ### Logitech MX Master
 
