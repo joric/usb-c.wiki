@@ -70,7 +70,7 @@ See https://www.aliexpress.com/item/32840308311.html
 
 ### 6-pin USB-C connector
 
-There were speculations about 6-pin USB-C connector. This connector is POWER ONLY, NO DATA!!! I am not using it.
+There were speculations about 6-pin USB-C connector. This connector is POWER ONLY, NO DATA!!!
 
 ![](https://i.imgur.com/CdgiX4f.jpg)
 
