@@ -8,7 +8,7 @@ This wiki is about USB-C adapters, and compatible devices. There is also Yang (Y
 
 ### MC00x
 
-Closed source, soldered in place of MicroUSB. There are MC00x and FMC00, F means reversed (V at left), it's very rare.
+Closed source, soldered in place of MicroUSB. There are MC00x and FMC00, F means reversed (V at left), it's rare but happens.
 
 ![](https://github.com/user-attachments/assets/4fdeaad0-04e0-4a88-b6b9-f005461e441a)
 
