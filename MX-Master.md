@@ -8,7 +8,7 @@ You can replace a stock battery with a 3-wire 582535 battery. You can even put a
 
 * https://www.reddit.com/r/logitech/comments/1psu169/mx_master_3_battery_replacement_diy_guide/
 
-Note that mice have different connectors, MX Master 1 uses a side-rail lateral connector (possibly DF59):
+Note that batteries have different connectors, MX Master 1 uses a side-rail lateral connector (possibly DF59):
 
 MX Master 1 (Hirose DF59 1.25mm) | MX Master 2 (JST ZH 1.5 mm)
 ---|---
