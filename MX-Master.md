@@ -1,3 +1,26 @@
+## Switches
+
+I use Kailh Silent Red (tactile) but their quality has deteriorated in recent batches (maybe I got fake ones). Red ones have 10m lifespan and 0.74N actuation, yellow ones have 20m lifespan and 0.55N actuation (too weak for a mouse).
+
+* https://www.reddit.com/r/MouseReview/comments/1giwe6g/regarding_kailh_silent_dot_reds_and_yellows/
+* https://www.kailhswitch.com/micro-switches/mouse-micro-switches/quiet-mute-micro-switches.html (datasheet)
+
+Huano Silent (brown ones, with yellow or white stem) are both linear (may feel tactile but travel is 2x longer than on Kailh), the only difference is durability. _Lifespan is different and nothing else. Yellow: 20M clicks. White: 10M clicks._
+
+* https://www.reddit.com/r/MouseReview/comments/1k4f78j/whats_the_difference_between_yellow_and_white/
+* https://www.bilibili.com/read/cv26572311/ article about how shitty Huano switches feel (Chinese)
+
+Kailh Silent (tactile, 7.3mm, best) | Huano Silent (linear, very bad) | Kailh LP (4.3 sanded to 3.5 mm)
+---|---|--
+![kailh_silent_yellow](https://github.com/user-attachments/assets/c5db88ad-192d-403b-8273-188d4ec69432)|![huano_silent](https://github.com/user-attachments/assets/1a6abea6-970d-4369-873b-0ed46f2348cb)|![middle button](https://github.com/user-attachments/assets/93bbb57e-6093-42b5-bd25-2d05094c7b66)
+
+Middle button apparently can be made from Kailh silent low-profile mouse switch (4.3 mm needs sanding down to 3.5 mm). The post is about MX Vertical but the switch looks the same.
+
+* https://www.reddit.com/r/logitech/comments/1lfsov0/why_on_earth_doesnt_the_mx_vertical_have_silent/o3qnrjl/
+* https://www.reddit.com/r/MouseReview/comments/18s8526/mx_vertical_with_silent_clicks/o3qotct/
+
+_I just did the silent switches mod last night, and loving it. I used the Kailh silent switches (red dot, 7.3mm height) to replace left and right click, and a shorter 4.3mm to replace the middle button under the scroll wheel. The new switch is still 0.8mm taller than the original so I had to sand down the part of plastic that hits the switch. That's super easy as there is plenty of material to sand and you can even try sanding a bit more or less to customize the travel._
+
 ## Batteries
 
 You can replace a stock battery with a 3-wire 582535 battery. You can even put a large 2-pin 2000 mAh 103450 (10 mm tall) battery there if you remove the battery holder (mouse weight would be about 170g total). 3-rd wire (ID/NTC) can be emulated with 10k resistor to ground (t~25C). Nokia BL-5C batteries fit the stock battery holder, but the mouse doesn't close.
@@ -53,29 +76,6 @@ There's a DIY way by Solderking @ youtube, just scrape MicroUSB traces off and s
 ![Screenshot 2025-05-07 172159](https://github.com/user-attachments/assets/f4663a1c-1313-4ebf-8165-353a34a1c24d)
 
 You don't really have to scrape off the traces just use kapton tape to cover them before soldering.
-
-## Switches
-
-I use Kailh Silent Red (tactile) but their quality has deteriorated in recent batches (maybe I got fake ones). Red ones have 10m lifespan and 0.74N actuation, yellow ones have 20m lifespan and 0.55N actuation (too weak for a mouse).
-
-* https://www.reddit.com/r/MouseReview/comments/1giwe6g/regarding_kailh_silent_dot_reds_and_yellows/
-* https://www.kailhswitch.com/micro-switches/mouse-micro-switches/quiet-mute-micro-switches.html (datasheet)
-
-Huano Silent (brown ones, with yellow or white stem) are both linear (may feel tactile but travel is 2x longer than on Kailh), the only difference is durability. _Lifespan is different and nothing else. Yellow: 20M clicks. White: 10M clicks._
-
-* https://www.reddit.com/r/MouseReview/comments/1k4f78j/whats_the_difference_between_yellow_and_white/
-* https://www.bilibili.com/read/cv26572311/ article about how shitty Huano switches feel (Chinese)
-
-Kailh Silent (tactile, 7.3mm, best) | Huano Silent (linear, very bad) | Kailh LP (4.3 sanded to 3.5 mm)
----|---|--
-![kailh_silent_yellow](https://github.com/user-attachments/assets/c5db88ad-192d-403b-8273-188d4ec69432)|![huano_silent](https://github.com/user-attachments/assets/1a6abea6-970d-4369-873b-0ed46f2348cb)|![middle button](https://github.com/user-attachments/assets/93bbb57e-6093-42b5-bd25-2d05094c7b66)
-
-Middle button apparently can be made from Kailh silent low-profile mouse switch (4.3 mm needs sanding down to 3.5 mm). The post is about MX Vertical but the switch looks the same.
-
-* https://www.reddit.com/r/logitech/comments/1lfsov0/why_on_earth_doesnt_the_mx_vertical_have_silent/o3qnrjl/
-* https://www.reddit.com/r/MouseReview/comments/18s8526/mx_vertical_with_silent_clicks/o3qotct/
-
-_I just did the silent switches mod last night, and loving it. I used the Kailh silent switches (red dot, 7.3mm height) to replace left and right click, and a shorter 4.3mm to replace the middle button under the scroll wheel. The new switch is still 0.8mm taller than the original so I had to sand down the part of plastic that hits the switch. That's super easy as there is plenty of material to sand and you can even try sanding a bit more or less to customize the travel._
 
 ## Ribbon Cables
 
