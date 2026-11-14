@@ -15,4 +15,6 @@ Used MC002. Charging appears to work but the rest did not fully work for some re
 
 Had to resolder the old MicroUSB back and everything worked again. Maybe I'll try one more time later.
 
-Regarding the housing it fits perfectly with about 1mm overhang (cut internal plastic lip a little bit).
+Regarding the housing it fits perfectly with about 1mm overhang (cut internal plastic holder a little bit).
+
+Sadly you can't rearrange buttons to match Nintendo controller, they are shaped to prevent any reordering.
