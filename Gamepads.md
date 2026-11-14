@@ -1,6 +1,6 @@
 # Shooting Plus X3
 
-Looks like noname Chinese controller. Costs about $5. Use R1 (right shoulder button) + Home to pair to Xbox mode.
+Looks like noname Chinese Bluetooth controller. Costs about $5. Use R1 (right shoulder button) + Home to pair to Xbox mode.
 
 ![0](https://github.com/user-attachments/assets/bca1f6be-e4eb-4cf9-aff6-102beecb4c65)
 
