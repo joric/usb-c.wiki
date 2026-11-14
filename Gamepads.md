@@ -11,6 +11,6 @@ Looks like noname Chinese controller. Costs about $5. Use R1 (right shoulder but
 Used MC002. Charging appears to work but the rest did not fully work for some reason, mulitple issues:
 
 1. No wired connection at all, neither with A-C cable nor with C-C cable, no USB device.
-2. Bluetooth modes refused to work for some reason, probably ID pin issue.
+2. Bluetooth pair mode selection refused to work for some reason, probably ID pin issue.
 
 Had to resolder the old MicroUSB back and everything worked again. Maybe I'll try one more time later.
