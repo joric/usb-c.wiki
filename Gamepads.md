@@ -14,3 +14,5 @@ Used MC002. Charging appears to work but the rest did not fully work for some re
 2. Bluetooth pair mode selection refused to work for some reason, probably ID pin issue.
 
 Had to resolder the old MicroUSB back and everything worked again. Maybe I'll try one more time later.
+
+Regarding the housing it fits perfectly with about 1mm overhang (cut internal plastic lip a little bit).
