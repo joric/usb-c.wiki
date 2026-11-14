@@ -1,0 +1,16 @@
+# Shooting Plus X3
+
+Looks like noname Chinese controller. Costs about $5. Use R1 (right shoulder button) + Home to pair to Xbox mode.
+
+![0]https://github.com/user-attachments/assets/bca1f6be-e4eb-4cf9-aff6-102beecb4c65)
+
+![1](https://github.com/user-attachments/assets/87a7f0cc-5b06-4269-9e21-53bfb9beea1c)
+
+![2](https://github.com/user-attachments/assets/d4f1a46b-2fd6-4c35-aa37-5588dc4e5e3b)
+
+Used MC002. Charging appears to work but the rest did not fully work for some reason, mulitple issues:
+
+1. No wired connection at all, neither with A-C cable nor with C-C cable, no USB device.
+2. Bluetooth modes refused to work for some reason, probably ID pin issue.
+
+Had to resolder the old MicroUSB back and everything worked again. Maybe I'll try one more time later.
