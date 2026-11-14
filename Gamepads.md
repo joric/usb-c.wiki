@@ -2,7 +2,7 @@
 
 Looks like noname Chinese controller. Costs about $5. Use R1 (right shoulder button) + Home to pair to Xbox mode.
 
-![0]https://github.com/user-attachments/assets/bca1f6be-e4eb-4cf9-aff6-102beecb4c65)
+![0](https://github.com/user-attachments/assets/bca1f6be-e4eb-4cf9-aff6-102beecb4c65)
 
 ![1](https://github.com/user-attachments/assets/87a7f0cc-5b06-4269-9e21-53bfb9beea1c)
 
