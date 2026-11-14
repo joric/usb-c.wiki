@@ -40,9 +40,9 @@ Moved to [[YDKB]].
 
 Moved to [[MX Master]].
 
-### Gamepad
+### Gamepads
 
-Moved to [[Gamepad]].
+Moved to [[Gamepads]].
 
 ### Miniware ES-120
 
