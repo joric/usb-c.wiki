@@ -40,6 +40,10 @@ Moved to [[YDKB]].
 
 Moved to [[MX Master]].
 
+### Gamepad
+
+Moved to [[Gamepad]].
+
 ### Miniware ES-120
 
 Miniware ES-120 screwdriver. Left G right V. So MC002 is fine. Checked with a multimeter.
