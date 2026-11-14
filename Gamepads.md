@@ -18,3 +18,7 @@ Had to resolder the old MicroUSB back and everything worked again. Maybe I'll tr
 Regarding the housing it fits perfectly with about 1mm overhang (cut internal plastic holder a little bit).
 
 Sadly you can't rearrange buttons to match Nintendo controller, they are shaped to prevent any reordering.
+
+Playing Ocarina of Time with it, but there's no gyro so targeting is an issue. Mouselook doesn't quite work either:
+
+* https://github.com/joaobyss/oot-lichii-keyboard-mouse/issues/3
