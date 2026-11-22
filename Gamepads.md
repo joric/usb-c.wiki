@@ -1,4 +1,4 @@
-# Shooting Plus X3
+## Shooting Plus X3
 
 Looks like noname Chinese Bluetooth controller. Costs about $5. Use R1 (right shoulder button) + Home to pair to Xbox mode.
 
@@ -22,3 +22,13 @@ Sadly you can't rearrange buttons to match Nintendo controller, they are shaped 
 Playing Ocarina of Time with it, but there's no gyro so targeting is an issue. Mouselook doesn't quite work either:
 
 * https://github.com/joaobyss/oot-lichii-keyboard-mouse/issues/3
+
+## Pro Controller
+
+Some kind of Pro Controller clone. Doesn't connect to Windows 11 Bluetooth (detects as Pro Controller, then disconnects).
+
+Regular topmount USB-C, prone to breaking. Looks like there's a 14-pin unpopulated placeholder for gyro and IC2530 by the side (charging chip?).
+
+![](https://github.com/user-attachments/assets/be5e5a6a-0f0a-475a-9a14-8e768836c70e)
+
+![](https://github.com/user-attachments/assets/4c93b8bf-155c-47fa-b135-b8bfaf7966a9)
